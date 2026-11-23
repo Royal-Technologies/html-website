@@ -1,0 +1,14 @@
+{
+  "name": "Mithila Polymer Industries Ltd",
+  "short_name": "Mithila Polymer",
+  "description": "Quality polymer products, manufactured in Bangladesh.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#19305A",
+  "icons": [
+    { "src": "assets/img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/img/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

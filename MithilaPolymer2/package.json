@@ -1,0 +1,14 @@
+{
+  "name": "mithila-polymer-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mithila Polymer Industries Ltd — marketing website",
+  "scripts": {
+    "build": "tailwindcss -c tailwind.config.cjs -i src/input.css -o assets/css/tailwind.css --minify",
+    "watch": "tailwindcss -c tailwind.config.cjs -i src/input.css -o assets/css/tailwind.css --watch",
+    "serve": "npx --yes http-server@14.1.1 . -p 8080 -c-1"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.17"
+  }
+}
