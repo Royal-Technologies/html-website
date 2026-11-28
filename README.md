@@ -74,6 +74,11 @@ A collection of modern, responsive, and production-ready static HTML websites de
 | 64 | **portfolio8** | Philanthropist & Humanitarian Welfare Portal (সমাজসেবক, দানবীর ও ফ্রি স্বাস্থ্য-শিক্ষা ট্রাস্ট) | [Preview portfolio8](https://royal-technologies.github.io/html-website/portfolio8/) |
 | 65 | **portfolio9** | Policy Maker & Public Intellectual (অর্থনীতিবিদ, পাবলিক পলিসি পেপারস ও কলাম সমগ্র) | [Preview portfolio9](https://royal-technologies.github.io/html-website/portfolio9/) |
 | 66 | **portfolio10** | Global Vision & Digital Reformer [English] (আন্তর্জাতিক কূটনীতি, স্মার্ট ডেল্টা ২০৩৫ ও সাইবার গভর্নেন্স) | [Preview portfolio10](https://royal-technologies.github.io/html-website/portfolio10/) |
+| 67 | **portfolio11** | Environmental & Climate Action Senator [English] (পরিবেশ সংরক্ষণ, জলবায়ু সহনশীলতা ও রিভার ডিফেন্স) | [Preview portfolio11](https://royal-technologies.github.io/html-website/portfolio11/) |
+| 68 | **portfolio12** | Economic Reformer & Global Trade Envoy [English] (অর্থনৈতিক আধুনিকায়ন, শিল্পায়ন ও এফডিআই করিডোর) | [Preview portfolio12](https://royal-technologies.github.io/html-website/portfolio12/) |
+| 69 | **portfolio13** | Universal Healthcare & Life-Saving Reformer [English] (সর্বজনীন স্বাস্থ্যসেবা, ফ্রি অ্যাম্বুলেন্স ও টেলিমেডিসিন) | [Preview portfolio13](https://royal-technologies.github.io/html-website/portfolio13/) |
+| 70 | **portfolio14** | Higher Education & STEAM Vanguard [English] (উচ্চশিক্ষা সংস্কার, সেশনজটমুক্ত ক্যাম্পাস ও গবেষণা অনুদান) | [Preview portfolio14](https://royal-technologies.github.io/html-website/portfolio14/) |
+| 71 | **portfolio15** | Judicial Integrity & Anti-Corruption Ombudsman [English] (দুর্নীতি দমন, আইনের শাসন ও নাগরিক অধিকার সুরক্ষা) | [Preview portfolio15](https://royal-technologies.github.io/html-website/portfolio15/) |
 
 ---
 
