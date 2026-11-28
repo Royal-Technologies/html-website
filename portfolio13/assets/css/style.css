@@ -1,21 +1,24 @@
 /* ==========================================================================
-   Portfolio 13: Healthcare Minister & Universal Health Coverage Crusader (English)
-   Pattern: Medical Clinical Trust, Life-Saving Dispatch & UHC Framework
+   Portfolio 13: Hospital Emergency Command & Healthcare Triage Portal (English)
+   Aesthetic: Clinical Emergency Red & Sterile White/Slate, Live ICU Radar,
+   Ambulance Telemetry, Zero-Refusal Triage Mandates, Urgent Healthcare Dispatch
    ========================================================================== */
 
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap');
+
 :root {
-  --primary: #0891b2;         /* Clinical Teal */
-  --primary-dark: #0e7490;
-  --secondary: #1d4ed8;       /* Cobalt Blue */
-  --accent: #ef4444;          /* Emergency Red */
-  --light-bg: #f0fdfa;        /* Soft Mint/Cyan Hospital Clean */
-  --card-bg: #ffffff;
-  --border: #ccfbf1;
-  --text-main: #0f172a;
-  --text-muted: #475569;
-  --radius: 12px;
-  --shadow: 0 10px 25px -5px rgba(8, 145, 178, 0.08);
-  --transition: all 0.25s ease;
+  --med-red: #dc2626;
+  --med-red-dark: #991b1b;
+  --med-cyan: #0284c7;
+  --med-slate: #0f172a;
+  --med-card: #1e293b;
+  --med-border: #334155;
+  --med-green: #10b981;
+  --med-bg: #f8fafc;
+  --text-dark: #0f172a;
+  --text-muted: #64748b;
+  --font-sans: 'Plus Jakarta Sans', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
 }
 
 * {
@@ -25,41 +28,35 @@
 }
 
 body {
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  background-color: var(--light-bg);
-  color: var(--text-main);
+  font-family: var(--font-sans);
+  background-color: var(--med-bg);
+  color: var(--text-dark);
   line-height: 1.65;
 }
 
-h1, h2, h3, h4, h5, h6 {
-  font-weight: 700;
-  color: var(--text-main);
-  line-height: 1.25;
-}
-
 a {
-  text-decoration: none;
   color: inherit;
-  transition: var(--transition);
+  text-decoration: none;
 }
 
 .container {
   width: 100%;
   max-width: 1240px;
   margin: 0 auto;
-  padding: 0 1.25rem;
+  padding: 0 1.5rem;
 }
 
-/* Header */
-.med-ticker {
-  background: #0f172a;
-  color: #e2e8f0;
-  padding: 0.5rem 0;
-  font-size: 0.85rem;
-  border-bottom: 2px solid var(--accent);
+/* Emergency Red Flasher Top Bar */
+.med-emergency-top {
+  background: var(--med-red);
+  color: #fff;
+  padding: 0.6rem 0;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 700;
 }
 
-.ticker-inner {
+.med-emergency-inner {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -67,256 +64,381 @@ a {
   gap: 0.5rem;
 }
 
-.ticker-inner strong {
-  color: #38bdf8;
+.blink-dot-med {
+  width: 10px;
+  height: 10px;
+  background: #fff;
+  border-radius: 50%;
+  display: inline-block;
+  animation: blinkFast 1s infinite alternate;
+  margin-right: 0.4rem;
 }
 
-.navbar {
+@keyframes blinkFast {
+  0% { opacity: 0.3; }
+  100% { opacity: 1; }
+}
+
+/* Header */
+.med-header {
+  background: #ffffff;
+  border-bottom: 2px solid #e2e8f0;
+  padding: 1.1rem 0;
   position: sticky;
   top: 0;
-  background: #ffffff;
-  border-bottom: 1px solid var(--border);
   z-index: 1000;
-  padding: 0.85rem 0;
 }
 
-.nav-inner {
+.med-header-inner {
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 
-.brand {
+.brand-triage {
   display: flex;
   align-items: center;
   gap: 0.75rem;
 }
 
-.brand-icon {
-  width: 42px;
-  height: 42px;
-  background: var(--primary);
-  color: #ffffff;
+.cross-badge {
+  width: 44px;
+  height: 44px;
+  background: var(--med-red);
   border-radius: 8px;
   display: flex;
   align-items: center;
   justify-content: center;
+  color: #fff;
   font-size: 1.3rem;
+  box-shadow: 0 4px 12px rgba(220, 38, 38, 0.3);
 }
 
-.brand h2 {
-  font-size: 1.25rem;
-  color: #0f172a;
+.brand-med-text h2 {
+  font-size: 1.3rem;
+  font-weight: 900;
+  color: var(--text-dark);
 }
 
-.brand span {
+.brand-med-text span {
   font-size: 0.78rem;
-  color: var(--primary);
+  color: var(--med-red);
   font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
 }
 
-.nav-links {
+.nav-med-links {
   display: flex;
-  align-items: center;
-  gap: 1.75rem;
+  gap: 1.5rem;
   list-style: none;
-}
-
-.nav-links a {
-  font-weight: 600;
-  color: var(--text-main);
   font-size: 0.92rem;
-}
-
-.nav-links a:hover {
-  color: var(--primary);
-}
-
-.btn-med {
-  background: var(--primary);
-  color: #ffffff;
-  padding: 0.65rem 1.3rem;
-  border-radius: 6px;
   font-weight: 700;
-  font-size: 0.9rem;
-  display: inline-flex;
   align-items: center;
-  gap: 0.4rem;
 }
 
-.btn-med:hover {
-  background: var(--primary-dark);
-}
-
-/* Hero */
-.hero {
-  padding: 4.5rem 0 3.5rem;
-  background: linear-gradient(135deg, #f0fdfa 0%, #ffffff 50%, #eff6ff 100%);
-  border-bottom: 1px solid var(--border);
-}
-
-.hero-grid {
-  display: grid;
-  grid-template-columns: 1.2fr 0.8fr;
-  align-items: center;
-  gap: 3.5rem;
-}
-
-.hero-badge {
+.btn-sos {
+  background: var(--med-red);
+  color: #fff;
+  padding: 0.55rem 1.35rem;
+  border-radius: 6px;
+  font-weight: 800;
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  background: #ccfbf1;
-  color: var(--primary-dark);
-  padding: 0.35rem 0.85rem;
-  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+.btn-sos:hover {
+  background: var(--med-red-dark);
+  transform: translateY(-2px);
+}
+
+/* Hero Emergency Section */
+.hero-med {
+  padding: 4.5rem 0 4rem;
+  background: linear-gradient(180deg, #ffffff 0%, #f1f5f9 100%);
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.hero-med-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 0.85fr;
+  gap: 3.5rem;
+  align-items: center;
+}
+
+.badge-med {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #fee2e2;
+  color: var(--med-red);
+  padding: 0.35rem 0.9rem;
+  border-radius: 50px;
+  font-weight: 800;
   font-size: 0.85rem;
-  font-weight: 700;
   margin-bottom: 1.25rem;
 }
 
-.hero h1 {
-  font-size: 3rem;
-  line-height: 1.18;
+.hero-med-grid h1 {
+  font-size: 3.2rem;
+  font-weight: 900;
+  line-height: 1.15;
+  color: var(--text-dark);
   margin-bottom: 1.25rem;
 }
 
-.hero h1 span {
-  color: var(--primary);
+.hero-med-grid h1 span {
+  color: var(--med-red);
 }
 
-.hero-desc {
+.hero-med-p {
   font-size: 1.15rem;
   color: var(--text-muted);
+  line-height: 1.7;
   margin-bottom: 2rem;
 }
 
-.hero-stats {
+/* Live ICU & Triage Radar Strip */
+.triage-radar-strip {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1.5rem;
-  border-top: 1px solid var(--border);
-  padding-top: 1.5rem;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin-top: 2rem;
 }
 
-.stat-item h3 {
-  font-size: 1.8rem;
-  color: var(--primary);
-  margin-bottom: 0.2rem;
-}
-
-.stat-item p {
-  font-size: 0.85rem;
-  color: var(--text-muted);
-}
-
-.hero-portrait {
-  border-radius: 16px;
-  overflow: hidden;
-  box-shadow: var(--shadow);
-  border: 4px solid #ffffff;
-}
-
-.hero-portrait img {
-  width: 100%;
-  height: 480px;
-  object-fit: cover;
-  object-position: top center;
-}
-
-/* UHC Pillars */
-.section {
-  padding: 5rem 0;
-}
-
-.section-head {
+.radar-item-box {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 1rem;
   text-align: center;
-  max-width: 700px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+}
+
+.radar-val {
+  font-family: var(--font-mono);
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--med-red);
+  display: block;
+}
+
+.radar-lbl {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+/* Doctor Leader Photo Frame */
+.med-leader-frame {
+  background: #ffffff;
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 10px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+}
+
+.med-leader-frame img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+}
+
+.med-leader-caption {
+  margin-top: 0.75rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 800;
+  font-size: 0.92rem;
+}
+
+/* 4 Core Public Healthcare Mandates */
+.section-med {
+  padding: 5rem 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.section-head-med {
+  text-align: center;
+  max-width: 720px;
   margin: 0 auto 3.5rem;
 }
 
-.section-head h2 {
-  font-size: 2.3rem;
-  margin-bottom: 0.5rem;
+.section-head-med h2 {
+  font-size: 2.4rem;
+  font-weight: 900;
+  margin-bottom: 0.75rem;
 }
 
-.uhc-grid {
+.section-head-med p {
+  color: var(--text-muted);
+  font-size: 1.05rem;
+}
+
+.mandates-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 1.75rem;
 }
 
-.uhc-card {
+.mandate-card {
   background: #ffffff;
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 2.25rem 2rem;
-  box-shadow: var(--shadow);
-  transition: var(--transition);
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 2rem;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+  transition: all 0.2s ease;
 }
 
-.uhc-card:hover {
-  transform: translateY(-5px);
-  border-color: var(--primary);
+.mandate-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--med-red);
+  box-shadow: 0 10px 25px rgba(220, 38, 38, 0.1);
 }
 
-.uhc-card .icon {
-  font-size: 2rem;
-  color: var(--primary);
-  margin-bottom: 1rem;
-}
-
-.uhc-card h3 {
-  font-size: 1.25rem;
-  margin-bottom: 0.5rem;
-}
-
-.uhc-card p {
-  font-size: 0.95rem;
-  color: var(--text-muted);
-}
-
-/* Footer */
-.footer {
-  background: #0f172a;
-  color: #94a3b8;
-  padding: 4.5rem 0 1.5rem;
-  border-top: 4px solid var(--primary);
-}
-
-.footer-grid {
-  display: grid;
-  grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
-  gap: 2.5rem;
-  margin-bottom: 3rem;
-}
-
-.footer h3 {
-  color: #ffffff;
-  font-size: 1.15rem;
+.mandate-icon {
+  width: 48px;
+  height: 48px;
+  background: #fee2e2;
+  color: var(--med-red);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
   margin-bottom: 1.25rem;
 }
 
-.footer-links {
-  list-style: none;
-}
-
-.footer-links li {
+.mandate-card h3 {
+  font-size: 1.3rem;
+  font-weight: 800;
   margin-bottom: 0.65rem;
 }
 
-.footer-links a:hover {
-  color: #38bdf8;
+.mandate-card p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  line-height: 1.65;
 }
 
-.footer-bottom {
-  text-align: center;
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
-  padding-top: 1.5rem;
-  font-size: 0.85rem;
+/* Emergency Dispatch & Triage Form */
+.dispatch-form-box {
+  max-width: 780px;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 2.5rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.06);
 }
 
-@media (max-width: 900px) {
-  .hero-grid, .footer-grid { grid-template-columns: 1fr; }
-  .hero-stats { grid-template-columns: 1fr; }
+.form-med {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.input-med {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 6px;
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.input-med:focus {
+  border-color: var(--med-red);
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.2);
+}
+
+/* Footer */
+.med-footer {
+  background: var(--med-slate);
+  color: #fff;
+  padding: 4.5rem 0 2rem;
+  font-size: 0.92rem;
+}
+
+.med-footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+  gap: 2.5rem;
+  margin-bottom: 3.5rem;
+}
+
+.med-f-col h4 {
+  color: #fee2e2;
+  font-size: 1.1rem;
+  font-weight: 800;
+  margin-bottom: 1.25rem;
+}
+
+.med-f-col p {
+  color: #94a3b8;
+  line-height: 1.7;
+}
+
+.med-f-col ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.med-f-col ul li a {
+  color: #cbd5e1;
+  transition: color 0.2s;
+}
+
+.med-f-col ul li a:hover {
+  color: var(--med-red);
+}
+
+.contact-med-row {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  color: #cbd5e1;
+  margin-bottom: 0.75rem;
+}
+
+.contact-med-row i {
+  color: var(--med-red);
+  margin-top: 0.25rem;
+}
+
+.med-bottom {
+  border-top: 1px solid #334155;
+  padding-top: 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  color: #94a3b8;
+}
+
+.med-bottom a {
+  color: #f87171;
+}
+
+@media (max-width: 950px) {
+  .hero-med-grid { grid-template-columns: 1fr; }
+  .med-footer-grid { grid-template-columns: 1fr 1fr; }
+  .triage-radar-strip { grid-template-columns: 1fr 1fr; }
+  .hero-med-grid h1 { font-size: 2.5rem; }
+}
+
+@media (max-width: 600px) {
+  .triage-radar-strip { grid-template-columns: 1fr; }
+  .med-footer-grid { grid-template-columns: 1fr; }
+  .nav-med-links { display: none; }
 }

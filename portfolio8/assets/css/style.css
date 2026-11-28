@@ -1,21 +1,23 @@
 /* ==========================================================================
-   Portfolio 8: Philanthropist & Humanitarian Welfare Portal
-   Pattern: Clean Non-Profit Transparency Hub & Relief Aid Dispatch
+   Portfolio 8: Charity:Water Radical Financial Transparency & Direct Impact Tracker (বাংলা)
+   Aesthetic: Clean White, Vivid Sunlight Yellow & Deep Charcoal, Large Metric Tickers,
+   Transparent Financial Donut/Bar Visualizers, Direct Aid Application Form
    ========================================================================== */
 
+@import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700;800&family=Inter:wght@400;600;800&display=swap');
+
 :root {
-  --primary: #0284c7;         /* Ocean Blue */
-  --primary-dark: #0369a1;
-  --secondary: #eab308;       /* Sunshine Gold */
-  --accent: #10b981;          /* Healing Emerald */
-  --dark: #0f172a;
-  --light-bg: #f8fafc;
-  --card-bg: #ffffff;
-  --border: #e2e8f0;
-  --text-muted: #64748b;
-  --radius: 14px;
-  --shadow: 0 10px 15px -3px rgba(2, 132, 199, 0.08);
-  --transition: all 0.25s ease;
+  --charity-yellow: #ffd200;
+  --charity-yellow-dark: #e6bd00;
+  --charity-charcoal: #1a1a1a;
+  --charity-gray-bg: #f9f9f8;
+  --charity-border: #e6e6e3;
+  --charity-cyan: #0099cc;
+  --charity-emerald: #10b981;
+  --text-dark: #1f2937;
+  --text-muted: #6b7280;
+  --font-bangla: 'Hind Siliguri', sans-serif;
+  --font-num: 'Inter', sans-serif;
 }
 
 * {
@@ -25,252 +27,453 @@
 }
 
 body {
-  font-family: 'Hind Siliguri', sans-serif;
-  color: var(--dark);
-  background-color: var(--light-bg);
-  line-height: 1.6;
+  font-family: var(--font-bangla);
+  background-color: #ffffff;
+  color: var(--text-dark);
+  line-height: 1.65;
 }
 
 a {
-  text-decoration: none;
   color: inherit;
-  transition: var(--transition);
+  text-decoration: none;
 }
 
 .container {
   width: 100%;
-  max-width: 1200px;
+  max-width: 1220px;
   margin: 0 auto;
-  padding: 0 1.25rem;
+  padding: 0 1.5rem;
+}
+
+/* 100% Model Top Notification */
+.top-model-bar {
+  background: var(--charity-charcoal);
+  color: #fff;
+  padding: 0.65rem 0;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.top-model-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.model-pill {
+  background: var(--charity-yellow);
+  color: #000;
+  font-weight: 800;
+  padding: 0.15rem 0.6rem;
+  border-radius: 4px;
+  font-size: 0.78rem;
 }
 
 /* Header */
 .charity-header {
   background: #ffffff;
-  border-bottom: 2px solid #e0f2fe;
-  padding: 1rem 0;
+  border-bottom: 1px solid var(--charity-border);
+  padding: 1.1rem 0;
   position: sticky;
   top: 0;
   z-index: 1000;
 }
 
-.header-inner {
+.header-flex {
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 
-.brand {
+.charity-brand {
   display: flex;
   align-items: center;
   gap: 0.75rem;
 }
 
-.brand-icon {
-  width: 44px;
-  height: 44px;
-  background: var(--primary);
-  color: #fff;
-  border-radius: 10px;
+.brand-water-drop {
+  width: 42px;
+  height: 42px;
+  background: var(--charity-yellow);
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(-45deg);
   display: flex;
   align-items: center;
   justify-content: center;
+}
+
+.brand-water-drop i {
+  transform: rotate(45deg);
+  color: #000;
+  font-size: 1.1rem;
+}
+
+.brand-info h2 {
   font-size: 1.3rem;
+  font-weight: 800;
+  line-height: 1.1;
 }
 
-.brand h2 {
-  font-size: 1.25rem;
-  color: var(--primary-dark);
-}
-
-.brand span {
+.brand-info span {
   font-size: 0.8rem;
-  color: var(--primary);
+  color: var(--text-muted);
   font-weight: 600;
 }
 
-.nav-links {
+.charity-nav-links {
   display: flex;
-  align-items: center;
   gap: 1.5rem;
   list-style: none;
-}
-
-.nav-links a {
   font-weight: 600;
-  color: var(--dark);
+  align-items: center;
 }
 
-.nav-links a:hover {
-  color: var(--primary);
+.btn-yellow-solid {
+  background: var(--charity-yellow);
+  color: #000;
+  font-weight: 700;
+  padding: 0.6rem 1.4rem;
+  border-radius: 50px;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 12px rgba(255, 210, 0, 0.4);
+}
+
+.btn-yellow-solid:hover {
+  background: var(--charity-yellow-dark);
+  transform: translateY(-2px);
 }
 
 /* Hero Section */
-.hero {
-  background: linear-gradient(135deg, #f0f9ff 0%, #ffffff 50%, #fefce8 100%);
-  padding: 4.5rem 0 3.5rem;
+.charity-hero {
+  padding: 4.5rem 0;
+  background: var(--charity-gray-bg);
+  border-bottom: 1px solid var(--charity-border);
 }
 
-.hero-grid {
+.hero-charity-grid {
   display: grid;
   grid-template-columns: 1.15fr 0.85fr;
+  gap: 3rem;
   align-items: center;
-  gap: 3.5rem;
 }
 
-.hero-tag {
-  background: #e0f2fe;
-  color: var(--primary);
-  padding: 0.35rem 0.85rem;
-  border-radius: 20px;
-  font-weight: 700;
+.hero-charity-content h1 {
+  font-size: 2.85rem;
+  font-weight: 800;
+  line-height: 1.25;
+  margin-bottom: 1.25rem;
+  color: var(--charity-charcoal);
+}
+
+.hero-charity-content p {
+  font-size: 1.15rem;
+  color: #4b5563;
+  margin-bottom: 2rem;
+  line-height: 1.7;
+}
+
+.hero-stats-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+  margin-top: 2rem;
+}
+
+.stat-item-box {
+  background: #ffffff;
+  border: 1px solid var(--charity-border);
+  padding: 1.25rem;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.stat-num-val {
+  font-family: var(--font-num);
+  font-size: 1.85rem;
+  font-weight: 800;
+  color: var(--charity-charcoal);
+  display: block;
+}
+
+.stat-label-desc {
   font-size: 0.85rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.leader-photo-frame-charity {
+  background: #ffffff;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid var(--charity-border);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+}
+
+.leader-photo-frame-charity img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+}
+
+.leader-caption-charity {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 700;
+}
+
+/* 100% Financial Model Explainer */
+.section {
+  padding: 4.5rem 0;
+  border-bottom: 1px solid var(--charity-border);
+}
+
+.section-head-center {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 3rem;
+}
+
+.section-head-center h2 {
+  font-size: 2.3rem;
+  font-weight: 800;
+  margin-bottom: 0.75rem;
+}
+
+.section-head-center p {
+  font-size: 1.05rem;
+  color: var(--text-muted);
+}
+
+.model-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+}
+
+.model-card {
+  background: #ffffff;
+  border: 2px solid var(--charity-border);
+  border-radius: 12px;
+  padding: 2.25rem;
+  position: relative;
+}
+
+.model-card.highlight {
+  border-color: var(--charity-yellow);
+  box-shadow: 0 10px 30px rgba(255, 210, 0, 0.15);
+}
+
+.model-tag {
+  background: var(--charity-yellow);
+  color: #000;
+  font-weight: 800;
+  font-size: 0.85rem;
+  padding: 0.25rem 0.75rem;
+  border-radius: 4px;
   display: inline-block;
   margin-bottom: 1rem;
 }
 
-.hero h1 {
-  font-size: 2.85rem;
-  line-height: 1.2;
+.model-card h3 {
+  font-size: 1.4rem;
+  font-weight: 800;
+  margin-bottom: 0.75rem;
+}
+
+.model-card p {
+  color: #4b5563;
+  line-height: 1.7;
+  font-size: 0.98rem;
+}
+
+/* Live Dispatch Projects Grid */
+.dispatch-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+}
+
+.dispatch-card {
+  background: #ffffff;
+  border: 1px solid var(--charity-border);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+}
+
+.dispatch-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+.dispatch-content {
+  padding: 1.5rem;
+}
+
+.dispatch-badge {
+  display: inline-block;
+  background: #e0f2fe;
+  color: #0284c7;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+  margin-bottom: 0.6rem;
+}
+
+.dispatch-content h4 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.dispatch-content p {
+  color: #4b5563;
+  font-size: 0.92rem;
+  line-height: 1.6;
   margin-bottom: 1rem;
 }
 
-.hero h1 span {
-  color: var(--primary);
+.dispatch-proof {
+  font-size: 0.82rem;
+  color: #6b7280;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  border-top: 1px solid #f3f4f6;
+  padding-top: 0.75rem;
 }
 
-.hero p {
-  font-size: 1.1rem;
-  color: var(--text-muted);
-  margin-bottom: 2rem;
+/* Direct Aid Application Form */
+.aid-form-section {
+  background: var(--charity-gray-bg);
 }
 
-.hero-img-box {
-  border-radius: 16px;
-  overflow: hidden;
-  box-shadow: 0 15px 30px -5px rgba(2, 132, 199, 0.15);
-  border: 4px solid #ffffff;
-}
-
-.hero-img-box img {
-  width: 100%;
-  height: 420px;
-  object-fit: cover;
-}
-
-/* Transparency & Impact Numbers */
-.impact-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 1.5rem;
-  margin: 3rem 0;
-}
-
-.impact-card {
-  background: #ffffff;
-  padding: 2rem;
-  border-radius: var(--radius);
-  border: 1px solid var(--border);
-  text-align: center;
-  box-shadow: var(--shadow);
-}
-
-.impact-card h3 {
-  font-size: 2.25rem;
-  color: var(--primary);
-  margin-bottom: 0.25rem;
-}
-
-.impact-card p {
-  color: var(--text-muted);
-  font-size: 0.95rem;
-  font-weight: 600;
-}
-
-/* Welfare Projects */
-.section {
-  padding: 4.5rem 0;
-}
-
-.section-head {
-  text-align: center;
-  max-width: 680px;
-  margin: 0 auto 3rem;
-}
-
-.section-head h2 {
-  font-size: 2.2rem;
-  margin-bottom: 0.5rem;
-}
-
-.projects-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 1.75rem;
-}
-
-.proj-card {
-  background: #ffffff;
-  padding: 2rem 1.75rem;
-  border-radius: var(--radius);
-  border: 1px solid var(--border);
-  box-shadow: var(--shadow);
-}
-
-.proj-card h3 {
-  font-size: 1.2rem;
-  color: var(--primary-dark);
-  margin-bottom: 0.5rem;
-}
-
-.proj-card p {
-  font-size: 0.92rem;
-  color: var(--text-muted);
-}
-
-/* Aid Request Form */
 .aid-form-box {
-  background: #ffffff;
-  border: 1px solid var(--border);
-  border-radius: 16px;
-  padding: 3rem;
-  max-width: 800px;
+  max-width: 750px;
   margin: 0 auto;
-  box-shadow: var(--shadow);
+  background: #ffffff;
+  border: 1px solid var(--charity-border);
+  border-radius: 14px;
+  padding: 2.5rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.aid-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 700;
+  font-size: 0.92rem;
+  margin-bottom: 0.4rem;
+}
+
+.input-charity {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border: 1.5px solid var(--charity-border);
+  border-radius: 8px;
+  font-family: var(--font-bangla);
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.input-charity:focus {
+  border-color: #000;
+  box-shadow: 0 0 0 3px rgba(255, 210, 0, 0.35);
 }
 
 /* Footer */
-.footer {
-  background: var(--dark);
-  color: #94a3b8;
-  padding: 4rem 0 1.5rem;
-  border-top: 4px solid var(--primary);
+.charity-footer {
+  background: var(--charity-charcoal);
+  color: #fff;
+  padding: 4rem 0 2rem;
+  font-size: 0.92rem;
 }
 
-.footer-grid {
+.charity-footer-grid {
   display: grid;
   grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
   gap: 2.5rem;
-  margin-bottom: 3rem;
+  margin-bottom: 3.5rem;
 }
 
-.footer h3 {
-  color: #ffffff;
-  font-size: 1.15rem;
-  margin-bottom: 1rem;
+.charity-f-col h4 {
+  color: var(--charity-yellow);
+  font-size: 1.1rem;
+  margin-bottom: 1.25rem;
 }
 
-.footer a:hover {
-  color: var(--primary);
+.charity-f-col p {
+  color: #9ca3af;
+  line-height: 1.7;
 }
 
-.footer-bottom {
-  text-align: center;
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
-  padding-top: 1.5rem;
-  font-size: 0.85rem;
+.charity-f-col ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
 }
 
-@media (max-width: 850px) {
-  .hero-grid, .footer-grid { grid-template-columns: 1fr; }
+.charity-f-col ul li a {
+  color: #d1d5db;
+  transition: color 0.2s;
+}
+
+.charity-f-col ul li a:hover {
+  color: var(--charity-yellow);
+}
+
+.contact-charity-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  color: #d1d5db;
+  margin-bottom: 0.75rem;
+}
+
+.contact-charity-row i {
+  color: var(--charity-yellow);
+  margin-top: 0.25rem;
+}
+
+.charity-bottom-copy {
+  border-top: 1px solid #374151;
+  padding-top: 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  color: #9ca3af;
+}
+
+.charity-bottom-copy a {
+  color: var(--charity-yellow);
+}
+
+@media (max-width: 900px) {
+  .hero-charity-grid { grid-template-columns: 1fr; }
+  .model-columns { grid-template-columns: 1fr; }
+  .charity-footer-grid { grid-template-columns: 1fr 1fr; }
+  .hero-charity-content h1 { font-size: 2.2rem; }
+}
+
+@media (max-width: 600px) {
+  .hero-stats-row { grid-template-columns: 1fr; }
+  .charity-footer-grid { grid-template-columns: 1fr; }
+  .charity-nav-links { display: none; }
 }

@@ -3,181 +3,333 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>নির্বাচনী কন্ট্রোল রুম ও প্রচার পোর্টাল — বিজয়ের ডাক</title>
-  <meta name="description" content="আসন্ন নির্বাচনের লাইভ কাউন্টডাউন, ভোটার গাইড, ব্যালট পেপারে সিল মারার নিয়ম ও কেন্দ্রীয় নির্বাচনী কন্ট্রোল রুম।">
+  <title>নাগরিক অধিকার ও পরিবর্তনের গণশপথ | মো. কামরুল হাসান</title>
+  <meta name="description" content="জননেতা মো. কামরুল হাসানের নেতৃত্বে নাগরিক অধিকার প্রতিষ্ঠা, জবাবদিহিতা ও ৫ দফা গণদাবিতে ঐক্যবদ্ধ গণস্বাক্ষর অভিযান।">
 
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='50' fill='%23dc2626'/><polygon points='40,25 70,50 40,75' fill='%23ffffff'/></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23ff4757'/><text x='50%' y='68%' font-size='60' font-weight='900' text-anchor='middle' fill='%23fff'>ক</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700;800&family=Tiro+Bangla:ital@0;1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
-  <!-- Countdown Bar -->
-  <div class="countdown-bar">
-    <div class="container countdown-inner">
-      <span><i class="fa-solid fa-fire text-warning"></i> ভোটগ্রহণের আর বাকি মাত্র:</span>
-      <div class="timer-box" id="liveTimer">
-        <span class="timer-unit">১৪ দিন</span> :
-        <span class="timer-unit">০৮ ঘণ্টা</span> :
-        <span class="timer-unit">৪৫ মি.</span> :
-        <span class="timer-unit">৩০ সে.</span>
-      </div>
-      <span>ভোটকেন্দ্র হেল্পলাইন: <strong>01552333272</strong></span>
+  <!-- Urgent Countdown Ribbon -->
+  <div class="urgent-ribbon">
+    <div class="container urgent-ribbon-inner">
+      <span><i class="fa-solid fa-fire"></i> <strong>জরুরি গণস্বাক্ষর অভিযান:</strong> আর মাত্র ২৪ দিন বাকি! আপনার একটি অঙ্গীকার গড়বে আমাদের আগামী।</span>
+      <span>হটলাইন: <strong>০১৫৫২৩৩৩২৭২</strong></span>
     </div>
   </div>
 
-  <!-- Navbar -->
-  <header class="navbar">
-    <div class="container nav-inner">
-      <a href="#home" class="brand">
-        <div class="brand-symbol"><i class="fa-solid fa-check-to-slot"></i></div>
-        <div>
-          <h2>কেন্দ্রীয় নির্বাচন পরিচালনা কমিটি</h2>
-          <span>উন্নয়ন, সততা ও পরিবর্তনের ডাক</span>
+  <!-- Header -->
+  <header class="funnel-header">
+    <div class="container header-inner">
+      <div class="brand-campaign">
+        <div class="brand-symbol"><i class="fa-solid fa-hand-fist"></i></div>
+        <div class="brand-text">
+          <h2>মো. কামরুল হাসান</h2>
+          <span>নাগরিক মঞ্চ ও অধিকার আন্দোলন</span>
         </div>
-      </a>
+      </div>
 
-      <nav>
-        <ul class="nav-links">
-          <li><a href="#home">হোম</a></li>
-          <li><a href="#guide">ভোট দেওয়ার নিয়ম</a></li>
-          <li><a href="#pledges">১০ নির্বাচনী অঙ্গীকার</a></li>
-          <li><a href="#slip">ভোটার স্লিপ খুঁজুন</a></li>
-          <li><a href="#volunteer" style="color: var(--primary);">পোলিং এজেন্ট সাইনআপ</a></li>
-        </ul>
-      </nav>
+      <ul class="nav-funnel-links">
+        <li><a href="#letter">খোলা চিঠি</a></li>
+        <li><a href="#demands">৫ দফা গণদাবি</a></li>
+        <li><a href="#rally">গণসমাবেশ</a></li>
+        <li><a href="#endorsements">জনসমর্থন</a></li>
+        <li><a href="#toolkit">অ্যাকশন কিট</a></li>
+        <li><a href="#pledge-box" class="btn-pledge-nav"><i class="fa-solid fa-pen-nib"></i> গণশপথে স্বাক্ষর করুন</a></li>
+      </ul>
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section class="hero" id="home">
-    <div class="container hero-grid">
-      <div>
-        <span style="background: #fef2f2; color: var(--primary); padding: 0.35rem 0.85rem; border-radius: 20px; font-weight: 700; font-size: 0.85rem; display: inline-block; margin-bottom: 1rem;">
-          <i class="fa-solid fa-bullhorn"></i> আপনার একটি মূল্যবান ভোট বদলে দেবে আগামী পাঁচ বছর
-        </span>
-        <h1>সততা ও উন্নয়নের পক্ষে <span>একটি সঠিক সিল</span>, গড়ে তুলবে নতুন সম্ভাবনা</h1>
+  <!-- Split Hero Funnel -->
+  <section class="hero-funnel" id="letter">
+    <div class="container funnel-grid">
+      <!-- Left: Open Letter -->
+      <div class="letter-box">
+        <div class="urgency-badge">
+          <i class="fa-solid fa-bell"></i> জাগ্রত নাগরিক সমাজের প্রতি একনিষ্ঠ আহ্বান
+        </div>
 
-        <!-- Symbol Spotlight -->
-        <div class="symbol-spotlight">
-          <div class="symbol-big-icon">
-            <i class="fa-solid fa-dove"></i>
+        <h1>চুপ করে থাকার দিন শেষ: <span>আমাদের অধিকার আমাদেরই ছিনিয়ে নিতে হবে</span></h1>
+
+        <div class="letter-content">
+          <p>
+            প্রিয় ভাই ও বোনেরা,<br>
+            বিগত এক দশকে আমরা দেখেছি কীভাবে মেহনতি মানুষের মুখের গ্রাস কেড়ে নেওয়া হয়েছে। হাসপাতালগুলোতে গরিবের ওষুধ গায়েব হয়ে যায়, সারের জন্য কৃষককে লাইনে দাঁড়িয়ে লাঞ্ছিত হতে হয়, আর মেধাবী তরুণদের চাকরি বিক্রি হয়ে যায় দুর্নীতির সিন্ডিকেটে।
+          </p>
+          <p>
+            আমি কোনো সুবিধাবাদী রাজনীতিকের মিথ্যা প্রতিশ্রুতি নিয়ে আসিনি। আমি আপনাদের মতোই একজন সাধারণ মানুষ, যিনি অন্যায়ের সাথে কখনো আপস করেননি। আমরা যদি আজ রুখে না দাঁড়াই, আমাদের আগামী প্রজন্ম কখনোই নিজের পায়ে দাঁড়াতে পারবে না।
+          </p>
+          <p>
+            তাই আজ আমি আপনাদের সামনে এই ঐতিহাসিক গণশপথের ডাক দিচ্ছি। আমরা ৫০,০০০ সচেতন নাগরিকের ঐক্যবদ্ধ স্বাক্ষর নিয়ে মাঠে নামছি। আসুন, পরিবর্তনের এই লড়াইয়ে আপনিও শামিল হোন।
+          </p>
+        </div>
+
+        <div class="letter-sign-strip">
+          <img src="assets/images/leader.jpg" alt="মো. কামরুল হাসান" class="leader-avatar-circle">
+          <div>
+            <h4 style="font-size: 1.15rem; font-weight: 800; color: #fff;">মো. কামরুল হাসান</h4>
+            <p style="font-size: 0.85rem; color: var(--action-amber); margin: 0;">সভাপতি, নাগরিক অধিকার পরিষদ ও সেবক</p>
           </div>
-          <div class="symbol-desc">
-            <h3>আমাদের মার্কা: শান্তির প্রতীক</h3>
-            <p>ব্যালট পেপারে শান্তির প্রতীকের ঘরে সিল মেরে বিপুল ভোটে বিজয়ী করুন।</p>
+        </div>
+      </div>
+
+      <!-- Right: Sticky Action Card & Thermometer -->
+      <div class="action-card-sticky" id="pledge-box">
+        <div class="action-card-header">
+          <h3>নাগরিক শপথ কার্ড</h3>
+          <p>পরিবর্তনের পক্ষে আপনার ভোট ও নৈতিক সমর্থন নিশ্চিত করুন</p>
+        </div>
+
+        <!-- Thermometer Progress -->
+        <div class="thermometer-wrap">
+          <div class="thermo-meta">
+            <span>স্বাক্ষর সংগৃহীত</span>
+            <strong style="color: var(--action-coral);">৩৮,৪৫০ / ৫০,০০০</strong>
+          </div>
+          <div class="thermo-bar">
+            <div class="thermo-fill"></div>
+          </div>
+          <div class="thermo-stats-strip">
+            <span>৭৬.৯% লক্ষ্যমাত্রা অর্জিত</span>
+            <span>বাকি মাত্র ১১,৫৫০ টি</span>
           </div>
         </div>
 
-        <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
-          <a href="#guide" style="background: var(--primary); color: #fff; padding: 0.85rem 1.8rem; border-radius: 8px; font-weight: 700;">
-            <i class="fa-solid fa-stamp"></i> ভোট দেওয়ার সঠিক নিয়ম
-          </a>
-          <a href="#slip" style="border: 2px solid var(--primary); color: var(--primary); padding: 0.85rem 1.8rem; border-radius: 8px; font-weight: 700;">
-            <i class="fa-solid fa-address-card"></i> ভোটার স্লিপ জানুন
-          </a>
-        </div>
-      </div>
+        <!-- Form -->
+        <form class="pledge-form" onsubmit="event.preventDefault(); alert('ধন্যবাদ! আপনার গণশপথ সফলভাবে তালিকাভুক্ত হয়েছে।');">
+          <input type="text" class="funnel-input" placeholder="আপনার পূর্ণ নাম" required>
+          <input type="tel" class="funnel-input" placeholder="মোবাইল নম্বর (SMS কনফার্মেশনের জন্য)" required>
+          <input type="text" class="funnel-input" placeholder="আপনার ইউনিয়ন / ওয়ার্ড / এলাকা" required>
+          
+          <select class="funnel-input" required>
+            <option value="" disabled selected>আপনার ভূমিকা নির্বাচন করুন</option>
+            <option value="voter">সচেতন ভোটার</option>
+            <option value="student">কলেজ / বিশ্ববিদ্যালয় শিক্ষার্থী</option>
+            <option value="farmer">কৃষক / মেহনতি শ্রমিক</option>
+            <option value="business">স্থানীয় ব্যবসায়ী</option>
+            <option value="volunteer">ভোটকেন্দ্রের স্বেচ্ছাসেবক</option>
+          </select>
 
-      <div class="hero-img-wrap">
-        <img src="assets/images/rally.jpg" alt="নির্বাচনী বিশাল জনসমাবেশ">
-      </div>
-    </div>
-  </section>
-
-  <!-- Ballot Guide Section -->
-  <section class="section" id="guide">
-    <div class="container">
-      <div class="section-head">
-        <span style="color: var(--primary); font-weight: 700; font-size: 0.9rem;">সচেতন ভোটার গাইড</span>
-        <h2>ব্যালট পেপারে সঠিক সিল মারার ৩টি নিয়ম</h2>
-        <p style="color: #64748b;">আপনার মহামূল্যবান ভোটটি যাতে কোনো ভুলে বাতিল না হয়, সেজন্য নিচের ধাপগুলো অনুসরণ করুন:</p>
-      </div>
-
-      <div class="ballot-guide-grid">
-        <div class="guide-step-card">
-          <div class="step-badge">১</div>
-          <h3>মার্কার ঘরের ভেতরে সিল দিন</h3>
-          <p>রাবার স্ট্যাম্পটি কালিতে ডুবিয়ে শান্তির প্রতীকের ঘরের ঠিক মাঝখানে সুস্পষ্টভাবে চাপ দিন। দাগের বাইরে যেন না যায়।</p>
-        </div>
-
-        <div class="guide-step-card">
-          <div class="step-badge">২</div>
-          <h3>লম্বালম্বিভাবে ব্যালট ভাঁজ করুন</h3>
-          <p>সিল মারার পর কালি যাতে অন্য প্রতীকের ঘরে না লাগে, সেজন্য ব্যালট পেপারটি লম্বালম্বিভাবে সতর্কতার সাথে ভাঁজ করুন।</p>
-        </div>
-
-        <div class="guide-step-card">
-          <div class="step-badge">৩</div>
-          <h3>স্বচ্ছ ব্যালট বাক্সে ফেলুন</h3>
-          <p>ভোটকক্ষের সামনে পোলিং অফিসারের সামনে রাখা নির্ধারিত স্বচ্ছ ব্যালট বাক্সে নিজ হাতে ব্যালটটি ফেলুন।</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Voter Slip Lookup Box -->
-  <section class="section" style="background: #f8fafc;" id="slip">
-    <div class="container">
-      <div class="voter-lookup-box">
-        <h2>আপনার ভোটকেন্দ্র ও ভোটার নম্বর জানেন তো?</h2>
-        <p>ভোটের দিন লাইনে দাঁড়িয়ে ভোগান্তি এড়াতে এখনই আপনার জাতীয় পরিচয়পত্র (NID) নম্বর দিয়ে ভোটার স্লিপের তথ্য জেনে নিন।</p>
-
-        <form id="slipForm" style="max-width: 650px; margin: 0 auto; display: flex; gap: 0.75rem; flex-wrap: wrap;">
-          <input type="text" placeholder="আপনার NID বা ভোটার নম্বর" style="flex: 1 1 220px; padding: 0.85rem 1rem; border-radius: 8px; border: none; font-size: 1rem;" required>
-          <input type="tel" placeholder="মোবাইল নম্বর" style="flex: 1 1 180px; padding: 0.85rem 1rem; border-radius: 8px; border: none; font-size: 1rem;" required>
-          <button type="submit" style="background: var(--primary); color: #fff; border: none; padding: 0.85rem 1.8rem; border-radius: 8px; font-weight: 700; cursor: pointer;">
-            তথ্য পাঠিয়ে দিন <i class="fa-solid fa-arrow-right"></i>
+          <button type="submit" class="btn-pledge-submit">
+            <i class="fa-solid fa-check-to-slot"></i> আমি গণশপথে স্বাক্ষর করলাম
           </button>
+
+          <div class="security-note">
+            <i class="fa-solid fa-lock"></i> আপনার তথ্য সম্পূর্ণ সুরক্ষিত এবং কেবল নাগরিক আন্দোলনের কাজেই ব্যবহৃত হবে।
+          </div>
         </form>
       </div>
     </div>
   </section>
 
-  <!-- Footer -->
-  <footer class="footer">
+  <!-- 5 Urgent Demands -->
+  <section class="section" id="demands">
     <div class="container">
-      <div class="footer-grid">
-        <div>
-          <h3>কেন্দ্রীয় নির্বাচন কন্ট্রোল রুম</h3>
-          <p>সুষ্ঠু, নিরপেক্ষ ও উৎসবমুখর পরিবেশে জনগণের ভোটাধিকার প্রতিষ্ঠায় দিনরাত কাজ করে যাচ্ছে আমাদের নির্বাচন মনিটরিং সেল।</p>
+      <div class="section-head-center">
+        <div class="urgency-badge" style="background: rgba(255, 165, 2, 0.15); color: var(--action-amber); border-color: rgba(255, 165, 2, 0.3);">
+          বাস্তবসম্মত গণদাবি
+        </div>
+        <h2>আমাদের ৫ দফা তাৎক্ষণিক গণদাবি</h2>
+        <p>জনগণের ভোটাধিকার ও জবাবদিহিতা নিশ্চিতকরণে আমাদের চূড়ান্ত অঙ্গীকারনামা</p>
+      </div>
+
+      <div class="demands-grid">
+        <div class="demand-card">
+          <span class="demand-badge">দাবি ০১</span>
+          <h3>কৃষকের সার ও ডিজেলের ভর্তুকি বৃদ্ধি</h3>
+          <p>কৃষি মৌসুমে কোনো ডিলার যেন কৃত্রিম সংকট সৃষ্টি করতে না পারে, তার জন্য ইউনিয়ন পর্যায়ে সামরিক ধাঁচে খাদ্য ও সার নজরদারি সেল গঠন।</p>
         </div>
 
-        <div>
-          <h3>ক্যাম্পেইন লিঙ্ক</h3>
-          <ul style="list-style: none;">
-            <li style="margin-bottom: 0.5rem;"><a href="#home">প্রধান পাতা</a></li>
-            <li style="margin-bottom: 0.5rem;"><a href="#guide">ভোট দেওয়ার গাইড</a></li>
-            <li style="margin-bottom: 0.5rem;"><a href="#slip">ভোটার স্লিপ সেল</a></li>
+        <div class="demand-card">
+          <span class="demand-badge">দাবি ০২</span>
+          <h3>দালালমুক্ত সরকারি হাসপাতাল</h3>
+          <p>উপজেলা স্বাস্থ্য কমপ্লেক্সে রোগী হয়রানি চিরতরে বন্ধ, ২৪ ঘণ্টা ডাক্তার উপস্থিতি এবং সকল টেস্টের সরকারি ফি ডিসপ্লেতে বাধ্যতামূলক করা।</p>
+        </div>
+
+        <div class="demand-card">
+          <span class="demand-badge">দাবি ০৩</span>
+          <h3>মেধাভিত্তিক নিয়োগ ও স্বচ্ছতা</h3>
+          <p>স্থানীয় সরকারি যেকোনো নিয়োগে ঘুষ বাণিজ্য বন্ধে সরাসরি ওপেন মেরিট তালিকা প্রকাশ এবং গণপরীক্ষা পদ্ধতি চালু করা।</p>
+        </div>
+
+        <div class="demand-card">
+          <span class="demand-badge">দাবি ০৪</span>
+          <h3>রাস্তা সংস্কারের লাইভ ভিডিও অডিট</h3>
+          <p>নিম্নমানের ইট-বালু ও পিচ দিয়ে রাস্তা বানানো রুখতে প্রতি কিলোমিটার সংস্কার কাজের সিসিটিভি ফুটেজ ও বিল অনলাইনে প্রকাশ।</p>
+        </div>
+
+        <div class="demand-card">
+          <span class="demand-badge">দাবি ০৫</span>
+          <h3>মাদক কারবারীদের বিরুদ্ধে জিরো টলারেন্স</h3>
+          <p>ওয়ার্ডে ওয়ার্ডে যুবসমাজকে সংগঠিত করে মাদক প্রতিরোধ স্কোয়াড এবং খেলাধুলা ও সাংস্কৃতিক কর্মকাণ্ডের পুনরুজ্জীবন।</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ground Rally Feature -->
+  <section class="section" style="background: rgba(15, 23, 42, 0.6);" id="rally">
+    <div class="container">
+      <div class="rally-feature">
+        <img src="assets/images/rally.jpg" alt="বিশাল গণসমাবেশ" class="rally-img">
+        <div class="rally-content">
+          <div class="urgency-badge"><i class="fa-solid fa-users"></i> জনতার বাঁধভাঙা জোয়ার</div>
+          <h3>"অন্যায় আর সইব না" — কেন্দ্রীয় শহীদ মিনারে লাখো জনতার শপথ</h3>
+          <p>
+            জননেতা মো. কামরুল হাসানের ডাকে দল-মত নির্বিশেষে সাধারণ কৃষক, শ্রমিক, ছাত্র ও গৃহিণীরা রাজপথে নেমে এসেছেন। ভয় ও শোষণের দেয়াল ভেঙে আমরা একসাথে নতুন এক মানবিক সমাজ গড়ে তুলবই ইনশাআল্লাহ।
+          </p>
+          <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+            <a href="#pledge-box" class="btn-pledge-nav"><i class="fa-solid fa-user-plus"></i> স্বেচ্ছাসেবক হিসেবে যোগ দিন</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Citizen Endorsement Wall -->
+  <section class="section" id="endorsements">
+    <div class="container">
+      <div class="section-head-center">
+        <h2>কেন সাধারণ মানুষ কামরুল ভাইয়ের পক্ষে?</h2>
+        <p>মাঠ পর্যায়ের শিক্ষক, কৃষক, সমাজকর্মী ও তরুণদের অকপট অভিমত</p>
+      </div>
+
+      <div class="endorsement-grid">
+        <div class="endorsement-card">
+          <p class="endorsement-quote">
+            "আমাদের গ্রামের কাঁচা রাস্তা নিয়ে ৩০ বছর ধরে নেতারা শুধু আশ্বাস দিয়েছেন। কামরুল ভাই নিজের উদ্যোগে মাটি কেটে ড্রেন পরিষ্কার করেছেন। আমরা এমন কাজপাগল সেবককেই চাই।"
+          </p>
+          <div class="endorser-meta">
+            <div class="endorser-initial">আ</div>
+            <div class="endorser-info">
+              <h5>আব্দুল মান্নান</h5>
+              <span>প্রবীণ কৃষক, ওয়ার্ড নং ৪</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="endorsement-card">
+          <p class="endorsement-quote">
+            "কলেজের দরিদ্র শিক্ষার্থীদের জন্য বিনামূল্যে বই ও কোচিং ব্যবস্থা করে দিয়েছেন তিনি। রাজনীতিতে এমন সৎ ও নিঃস্বার্থ মানুষ আজকাল সত্যিই বিরল।"
+          </p>
+          <div class="endorser-meta">
+            <div class="endorser-initial">না</div>
+            <div class="endorser-info">
+              <h5>নাজমুন নাহার</h5>
+              <span>অবসরপ্রাপ্ত প্রধান শিক্ষিকা</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="endorsement-card">
+          <p class="endorsement-quote">
+            "আমরা তরুণেরা ঘুষ ছাড়া চাকরি পাওয়ার স্বপ্ন হারিয়ে ফেলেছিলাম। কামরুল ভাই আমাদের আশার আলো দেখিয়েছেন। আমরা ৫০ জন বন্ধু স্বেচ্ছায় ওনার প্রচারণায় মাঠে নেমেছি।"
+          </p>
+          <div class="endorser-meta">
+            <div class="endorser-initial">রা</div>
+            <div class="endorser-info">
+              <h5>রাকিবুল ইসলাম</h5>
+              <span>বিশ্ববিদ্যালয় শিক্ষার্থী ও যুব সংগঠক</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Citizen Action Kit -->
+  <section class="section" style="background: rgba(30, 41, 59, 0.4);" id="toolkit">
+    <div class="container">
+      <div class="toolkit-box">
+        <h2 style="font-size: 2rem; margin-bottom: 0.75rem;">নাগরিক অ্যাকশন কিট ডাউনলোড করুন</h2>
+        <p style="max-width: 650px; margin: 0 auto; color: var(--text-dim);">
+          আপনার এলাকার ভোটারদের সচেতন করতে আমাদের লিফলেট, নির্বাচনী বিধিমালা নির্দেশিকা এবং ভোটকেন্দ্র পর্যবেক্ষণ চেকলিস্ট এখনই বিনামূল্যে ডাউনলোড করুন।
+        </p>
+
+        <div class="toolkit-buttons">
+          <a href="#" class="btn-tool" onclick="alert('৫ দফা ইশতেহার ডাউনলোড শুরু হচ্ছে...');"><i class="fa-solid fa-file-pdf"></i> ৫ দফা পূর্ণাঙ্গ ইশতেহার (PDF)</a>
+          <a href="#" class="btn-tool" onclick="alert('ভোটকেন্দ্র গাইড ডাউনলোড হচ্ছে...');"><i class="fa-solid fa-clipboard-check"></i> ভোটকেন্দ্র সহায়িকা ও নিয়মাবলী</a>
+          <a href="https://wa.me/8801552333272" target="_blank" class="btn-tool" style="background: #25d366; border-color: #25d366;"><i class="fa-brands fa-whatsapp"></i> হোয়াটসঅ্যাপ গ্রুপে যুক্ত হোন</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="funnel-footer">
+    <div class="container">
+      <div class="footer-columns">
+        <div class="footer-col">
+          <div class="brand-campaign" style="margin-bottom: 1rem;">
+            <div class="brand-symbol"><i class="fa-solid fa-hand-fist"></i></div>
+            <div class="brand-text">
+              <h2>মো. কামরুল হাসান</h2>
+              <span>নাগরিক অধিকার পরিষদ</span>
+            </div>
+          </div>
+          <p>
+            সাধারণ মানুষের ন্যায্য অধিকার ফিরিয়ে দেওয়ার লড়াইয়ে আমরা বদ্ধপরিকর। সততা ও সাহসিকতার সাথে আমরা এক দুর্নীতিমুক্ত নতুন ভোরের প্রত্যাশায়।
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>ক্যাম্পেইন ন্যাভিগেশন</h4>
+          <ul>
+            <li><a href="#letter">প্রার্থীর খোলা চিঠি</a></li>
+            <li><a href="#pledge-box">গণশপথ আবেদন</a></li>
+            <li><a href="#demands">৫ দফা মূল দাবি</a></li>
+            <li><a href="#rally">জনতার গণসমাবেশ</a></li>
+            <li><a href="#endorsements">নাগরিক মতামত</a></li>
+            <li><a href="#toolkit">অ্যাকশন কিট</a></li>
           </ul>
         </div>
 
-        <div>
-          <h3>ভোটার সহায়তা</h3>
-          <ul style="list-style: none;">
-            <li style="margin-bottom: 0.5rem;"><a href="#">কেন্দ্র তালিকা ডাউনলোড</a></li>
-            <li style="margin-bottom: 0.5rem;"><a href="#">নির্বাচনী আচরণবিধি</a></li>
-            <li style="margin-bottom: 0.5rem;"><a href="#">জরুরি কন্ট্রোল সেল</a></li>
+        <div class="footer-col">
+          <h4>কার্যক্রম</h4>
+          <ul>
+            <li><a href="#pledge-box">স্বেচ্ছাসেবক নিবন্ধন</a></li>
+            <li><a href="#demands">দুর্নীতি বিরোধী সেল</a></li>
+            <li><a href="#toolkit">ভোটকেন্দ্র এজেন্ট গাইড</a></li>
+            <li><a href="#toolkit">সোশ্যাল মিডিয়া ক্যাম্পেইন</a></li>
           </ul>
         </div>
 
-        <div>
-          <h3>কন্ট্রোল রুমের ঠিকানা</h3>
-          <p><i class="fa-solid fa-location-dot"></i> D - 408, Housing Estate, Kushtia</p>
-          <p><i class="fa-solid fa-phone"></i> হটলাইন: 01552333272</p>
-          <p><i class="fa-solid fa-envelope"></i> ইমেইল: info@royaltechbd.com</p>
+        <div class="footer-col">
+          <h4>কেন্দ্রীয় প্রচার দপ্তর</h4>
+          <div class="contact-row">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>D - 408, Housing Estate, Kushtia</span>
+          </div>
+          <div class="contact-row">
+            <i class="fa-solid fa-phone"></i>
+            <span>01552333272</span>
+          </div>
+          <div class="contact-row">
+            <i class="fa-solid fa-envelope"></i>
+            <span>info@royaltechbd.com</span>
+          </div>
+          <div class="contact-row">
+            <i class="fa-solid fa-calendar-check"></i>
+            <span>প্রতিদিন সকাল ৯:০০ — রাত ১০:০০</span>
+          </div>
         </div>
       </div>
 
-      <div class="footer-bottom">
-        <p>&copy; ২০২৬ কেন্দ্রীয় নির্বাচন পরিচালনা পরিষদ। সর্বস্বত্ব সংরক্ষিত। | Powered by <a href="https://www.royaltechbd.com/" target="_blank" style="color: #f87171; font-weight: 600;">Royal Technologies</a></p>
+      <div class="footer-bottom-bar">
+        <div>
+          &copy; ২০২৬ মো. কামরুল হাসান ক্যাম্পেইন পরিষদ। সর্বস্বত্ব সংরক্ষিত।
+        </div>
+        <div>
+          Powered by <a href="https://www.royaltechbd.com/" target="_blank" rel="noopener">Royal Technologies</a>.
+        </div>
       </div>
     </div>
   </footer>
 
-  <script src="assets/js/main.js"></script>
 </body>
 </html>

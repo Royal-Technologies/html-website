@@ -1,20 +1,27 @@
 /* ==========================================================================
-   Portfolio 10: Global Vision / Digital Reformer & Diplomatic Statesman (English)
-   Pattern: Cyber-Clean Glassmorphism & Smart Delta 2035 Framework
+   Portfolio 10: Cyber-Glass & Holographic 2035 (Futuristic Civic AI - English)
+   Aesthetic: Deep Space Black, Neon Cyan & Electric Violet Glows, Glassmorphism
+   (Backdrop-filter blur), Holographic Rings, Telemetry Meters, AI Chat Simulator
    ========================================================================== */
 
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&family=JetBrains+Mono:wght@400;600;700&display=swap');
+
 :root {
-  --bg-dark: #0a0e17;
-  --bg-card: rgba(16, 24, 39, 0.75);
-  --border: rgba(255, 255, 255, 0.08);
-  --border-glow: #10b981;
-  --text-main: #f3f4f6;
-  --text-muted: #9ca3af;
-  --emerald: #10b981;
-  --emerald-glow: rgba(16, 185, 129, 0.3);
-  --cyan: #06b6d4;
-  --radius: 16px;
-  --transition: all 0.3s ease;
+  --space-bg: #060811;
+  --space-surface: rgba(15, 23, 42, 0.65);
+  --space-card: rgba(22, 32, 58, 0.45);
+  --neon-cyan: #00f3ff;
+  --neon-violet: #a855f7;
+  --neon-emerald: #10b981;
+  --neon-amber: #f59e0b;
+  --text-white: #f8fafc;
+  --text-dim: #94a3b8;
+  --glass-border: 1px solid rgba(0, 243, 255, 0.18);
+  --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  --glow-cyan: 0 0 25px rgba(0, 243, 255, 0.35);
+  --font-main: 'Plus Jakarta Sans', sans-serif;
+  --font-head: 'Space Grotesk', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
 }
 
 * {
@@ -23,254 +30,463 @@
   box-sizing: border-box;
 }
 
-html {
-  scroll-behavior: smooth;
-  font-size: 16px;
-}
-
 body {
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  background-color: var(--bg-dark);
-  color: var(--text-main);
-  line-height: 1.6;
-}
-
-h1, h2, h3, h4, h5, h6 {
-  font-weight: 700;
-  color: #ffffff;
-  letter-spacing: -0.02em;
+  font-family: var(--font-main);
+  background-color: var(--space-bg);
+  color: var(--text-white);
+  line-height: 1.65;
+  background-image: 
+    radial-gradient(circle at 15% 15%, rgba(168, 85, 247, 0.12) 0%, transparent 40%),
+    radial-gradient(circle at 85% 70%, rgba(0, 243, 255, 0.1) 0%, transparent 45%);
+  background-attachment: fixed;
+  overflow-x: hidden;
 }
 
 a {
-  text-decoration: none;
   color: inherit;
-  transition: var(--transition);
+  text-decoration: none;
 }
 
 .container {
   width: 100%;
   max-width: 1240px;
   margin: 0 auto;
-  padding: 0 1.25rem;
+  padding: 0 1.5rem;
+}
+
+/* Holographic Top Ticker */
+.cyber-ticker {
+  background: rgba(8, 12, 24, 0.9);
+  border-bottom: 1px solid rgba(0, 243, 255, 0.2);
+  padding: 0.5rem 0;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  color: var(--neon-cyan);
+}
+
+.ticker-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.pulse-dot {
+  width: 8px;
+  height: 8px;
+  background: var(--neon-cyan);
+  border-radius: 50%;
+  box-shadow: 0 0 8px var(--neon-cyan);
+  display: inline-block;
+  margin-right: 0.4rem;
 }
 
 /* Glass Header */
 .cyber-header {
+  background: rgba(6, 8, 17, 0.8);
+  backdrop-filter: blur(20px);
+  border-bottom: var(--glass-border);
+  padding: 1.1rem 0;
   position: sticky;
   top: 0;
-  background: rgba(10, 14, 23, 0.85);
-  backdrop-filter: blur(16px);
-  border-bottom: 1px solid var(--border);
   z-index: 1000;
-  padding: 1rem 0;
 }
 
-.header-inner {
+.header-inner-cyber {
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 
-.brand {
+.brand-hologram {
   display: flex;
   align-items: center;
-  gap: 0.75rem;
+  gap: 0.85rem;
 }
 
-.brand-gem {
-  width: 40px;
-  height: 40px;
+.holo-hexagon {
+  width: 44px;
+  height: 44px;
+  background: linear-gradient(135deg, rgba(0, 243, 255, 0.2), rgba(168, 85, 247, 0.3));
+  border: 1px solid var(--neon-cyan);
   border-radius: 10px;
-  background: linear-gradient(135deg, var(--emerald), var(--cyan));
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #000;
+  color: var(--neon-cyan);
   font-size: 1.25rem;
+  box-shadow: var(--glow-cyan);
 }
 
-.brand h2 {
-  font-size: 1.25rem;
-  line-height: 1.2;
-}
-
-.brand span {
-  font-size: 0.78rem;
-  color: var(--emerald);
-  letter-spacing: 0.5px;
-  font-weight: 600;
-}
-
-.nav-links {
-  display: flex;
-  gap: 1.75rem;
-  list-style: none;
-}
-
-.nav-links a {
-  color: var(--text-muted);
-  font-size: 0.92rem;
-  font-weight: 500;
-}
-
-.nav-links a:hover {
-  color: var(--emerald);
-}
-
-.btn-cyber {
-  background: var(--emerald);
-  color: #0a0e17;
-  padding: 0.6rem 1.3rem;
-  border-radius: 8px;
+.brand-title-cyber h2 {
+  font-family: var(--font-head);
+  font-size: 1.3rem;
   font-weight: 700;
-  font-size: 0.9rem;
-  display: inline-flex;
+  letter-spacing: -0.01em;
+}
+
+.brand-title-cyber span {
+  font-size: 0.75rem;
+  color: var(--neon-cyan);
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.nav-cyber-links {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+  font-size: 0.92rem;
+  font-weight: 600;
   align-items: center;
-  gap: 0.4rem;
 }
 
-.btn-cyber:hover {
-  box-shadow: 0 0 25px var(--emerald-glow);
-  transform: translateY(-2px);
+.nav-cyber-links a {
+  color: var(--text-dim);
+  transition: color 0.2s;
 }
 
-/* Hero Section */
-.hero {
-  padding: 5rem 0 4rem;
+.nav-cyber-links a:hover {
+  color: var(--neon-cyan);
 }
 
-.hero-grid {
-  display: grid;
-  grid-template-columns: 1.2fr 0.8fr;
-  align-items: center;
-  gap: 3.5rem;
-}
-
-.hero-badge {
+.btn-cyber-neon {
+  background: linear-gradient(135deg, rgba(0, 243, 255, 0.2), rgba(168, 85, 247, 0.3));
+  color: #fff;
+  border: 1px solid var(--neon-cyan);
+  padding: 0.55rem 1.35rem;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 0.88rem;
+  box-shadow: 0 0 15px rgba(0, 243, 255, 0.25);
+  transition: all 0.2s ease;
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  background: rgba(16, 185, 129, 0.1);
-  color: var(--emerald);
-  padding: 0.35rem 0.85rem;
+}
+
+.btn-cyber-neon:hover {
+  background: var(--neon-cyan);
+  color: #060811;
+  box-shadow: var(--glow-cyan);
+  transform: translateY(-2px);
+}
+
+/* Hero Cyber Grid */
+.hero-cyber {
+  padding: 5rem 0 4rem;
+}
+
+.hero-spatial-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.85fr;
+  gap: 3.5rem;
+  align-items: center;
+}
+
+.badge-quantum {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(0, 243, 255, 0.08);
+  border: 1px solid rgba(0, 243, 255, 0.3);
+  padding: 0.35rem 1rem;
   border-radius: 50px;
-  font-size: 0.85rem;
-  font-weight: 600;
-  border: 1px solid rgba(16, 185, 129, 0.2);
+  font-size: 0.82rem;
+  font-family: var(--font-mono);
+  color: var(--neon-cyan);
   margin-bottom: 1.25rem;
 }
 
-.hero h1 {
-  font-size: 3.25rem;
+.hero-spatial-grid h1 {
+  font-family: var(--font-head);
+  font-size: 3.4rem;
+  font-weight: 800;
   line-height: 1.15;
   margin-bottom: 1.25rem;
+  letter-spacing: -0.02em;
 }
 
-.hero h1 span {
-  background: linear-gradient(135deg, var(--emerald) 0%, var(--cyan) 100%);
+.hero-spatial-grid h1 span.glow-txt {
+  background: linear-gradient(90deg, var(--neon-cyan), var(--neon-violet));
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
-.hero p {
+.hero-cyber-p {
   font-size: 1.15rem;
-  color: var(--text-muted);
+  color: var(--text-dim);
+  line-height: 1.7;
   margin-bottom: 2rem;
 }
 
-.hero-img-wrap {
-  border-radius: 20px;
-  overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7);
+/* Telemetry Mini Widgets */
+.telemetry-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+  margin-top: 2rem;
 }
 
-.hero-img-wrap img {
-  width: 100%;
-  height: 500px;
-  object-fit: cover;
-  object-position: top center;
-}
-
-/* 2035 Delta Framework Cards */
-.section {
-  padding: 5rem 0;
-}
-
-.section-head {
+.telemetry-card {
+  background: var(--space-card);
+  backdrop-filter: blur(16px);
+  border: var(--glass-border);
+  padding: 1.25rem;
+  border-radius: 10px;
   text-align: center;
-  max-width: 700px;
+}
+
+.telemetry-val {
+  font-family: var(--font-mono);
+  font-size: 1.85rem;
+  font-weight: 700;
+  color: var(--neon-cyan);
+  display: block;
+}
+
+.telemetry-label {
+  font-size: 0.8rem;
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Hologram Photo Card */
+.holo-photo-container {
+  background: var(--space-card);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(0, 243, 255, 0.3);
+  border-radius: 16px;
+  padding: 14px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.7), 0 0 30px rgba(0, 243, 255, 0.15);
+  position: relative;
+}
+
+.holo-photo-container img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+}
+
+.holo-tag-strip {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+}
+
+/* Futuristic Infrastructure Modules */
+.section-cyber {
+  padding: 5rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.section-head-cyber {
+  text-align: center;
+  max-width: 760px;
   margin: 0 auto 3.5rem;
 }
 
-.section-head h2 {
-  font-size: 2.4rem;
+.section-head-cyber h2 {
+  font-family: var(--font-head);
+  font-size: 2.5rem;
+  font-weight: 800;
   margin-bottom: 0.75rem;
 }
 
-.framework-grid {
+.section-head-cyber p {
+  color: var(--text-dim);
+  font-size: 1.05rem;
+}
+
+.cyber-grid-4 {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
   gap: 1.75rem;
 }
 
-.glass-card {
-  background: var(--bg-card);
-  backdrop-filter: blur(12px);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 2.25rem 2rem;
-  transition: var(--transition);
+.cyber-module-card {
+  background: var(--space-card);
+  backdrop-filter: blur(16px);
+  border: var(--glass-border);
+  border-radius: 12px;
+  padding: 2rem;
+  transition: all 0.25s ease;
+  position: relative;
 }
 
-.glass-card:hover {
+.cyber-module-card:hover {
   transform: translateY(-5px);
-  border-color: var(--emerald);
-  box-shadow: 0 10px 30px -5px var(--emerald-glow);
+  border-color: var(--neon-cyan);
+  box-shadow: var(--glow-cyan);
 }
 
-.glass-card h3 {
+.module-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 10px;
+  background: rgba(0, 243, 255, 0.1);
+  border: 1px solid var(--neon-cyan);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--neon-cyan);
+  font-size: 1.4rem;
+  margin-bottom: 1.25rem;
+}
+
+.cyber-module-card h3 {
+  font-family: var(--font-head);
   font-size: 1.3rem;
-  margin: 1rem 0 0.5rem;
+  margin-bottom: 0.65rem;
 }
 
-.glass-card p {
+.cyber-module-card p {
+  color: var(--text-dim);
   font-size: 0.95rem;
-  color: var(--text-muted);
+  line-height: 1.65;
+}
+
+/* AI Copilot & Civic Telemetry Section */
+.telemetry-terminal-box {
+  background: #090d18;
+  border: 1px solid rgba(0, 243, 255, 0.3);
+  border-radius: 12px;
+  padding: 2.25rem;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+  font-family: var(--font-mono);
+}
+
+.terminal-line {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.92rem;
+}
+
+.terminal-line .t-lbl { color: var(--neon-cyan); font-weight: 700; }
+.terminal-line .t-val { color: #f8fafc; }
+
+/* Interactive Query Form */
+.query-box-cyber {
+  background: var(--space-card);
+  backdrop-filter: blur(20px);
+  border: var(--glass-border);
+  border-radius: 14px;
+  padding: 2.5rem;
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.cyber-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.cyber-input {
+  width: 100%;
+  padding: 0.9rem 1.1rem;
+  background: rgba(6, 8, 17, 0.7);
+  border: 1px solid rgba(0, 243, 255, 0.25);
+  border-radius: 8px;
+  color: #fff;
+  font-family: var(--font-main);
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.cyber-input:focus {
+  border-color: var(--neon-cyan);
+  box-shadow: 0 0 15px rgba(0, 243, 255, 0.3);
 }
 
 /* Footer */
-.footer {
-  background: #060910;
-  border-top: 1px solid var(--border);
+.cyber-footer {
+  background: #04060b;
+  border-top: var(--glass-border);
   padding: 4.5rem 0 2rem;
-  color: var(--text-muted);
+  font-size: 0.92rem;
 }
 
-.footer-grid {
+.cyber-footer-grid {
   display: grid;
   grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
   gap: 2.5rem;
-  margin-bottom: 3rem;
+  margin-bottom: 3.5rem;
 }
 
-.footer h3 {
-  color: #ffffff;
+.cyber-f-col h4 {
+  font-family: var(--font-head);
+  color: var(--neon-cyan);
   font-size: 1.15rem;
   margin-bottom: 1.25rem;
 }
 
-.footer a:hover {
-  color: var(--emerald);
+.cyber-f-col p {
+  color: var(--text-dim);
+  line-height: 1.7;
 }
 
-.footer-bottom {
-  border-top: 1px solid rgba(255, 255, 255, 0.06);
-  padding-top: 1.75rem;
-  text-align: center;
-  font-size: 0.85rem;
+.cyber-f-col ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
 }
 
-@media (max-width: 900px) {
-  .hero-grid, .footer-grid { grid-template-columns: 1fr; }
+.cyber-f-col ul li a {
+  color: var(--text-dim);
+  transition: color 0.2s;
+}
+
+.cyber-f-col ul li a:hover {
+  color: var(--neon-cyan);
+}
+
+.contact-cyber-row {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  color: var(--text-dim);
+  margin-bottom: 0.75rem;
+}
+
+.contact-cyber-row i {
+  color: var(--neon-cyan);
+  margin-top: 0.25rem;
+}
+
+.cyber-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  color: var(--text-dim);
+}
+
+.cyber-bottom a {
+  color: var(--neon-cyan);
+}
+
+@media (max-width: 950px) {
+  .hero-spatial-grid { grid-template-columns: 1fr; }
+  .cyber-footer-grid { grid-template-columns: 1fr 1fr; }
+  .hero-spatial-grid h1 { font-size: 2.6rem; }
+}
+
+@media (max-width: 600px) {
+  .telemetry-row { grid-template-columns: 1fr; }
+  .cyber-footer-grid { grid-template-columns: 1fr; }
+  .nav-cyber-links { display: none; }
 }
