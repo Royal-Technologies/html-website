@@ -484,7 +484,66 @@ a {
   color: var(--law-gold);
 }
 
+.mobile-toggle {
+  display: none;
+  background: var(--law-card);
+  border: 1px solid var(--law-gold);
+  color: var(--law-gold);
+  font-size: 1.25rem;
+  width: 42px;
+  height: 42px;
+  border-radius: 4px;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.mobile-toggle:hover {
+  background: var(--law-gold);
+  color: #0b1120;
+}
+
 @media (max-width: 950px) {
+  .law-header-inner { position: relative; }
+  .mobile-toggle { display: flex; }
+
+  .nav-law-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #0f1629;
+    border: 1px solid var(--law-gold);
+    border-radius: 4px;
+    padding: 1.5rem;
+    flex-direction: column;
+    gap: 0.85rem;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.8);
+    z-index: 1000;
+    margin-top: 0.5rem;
+  }
+
+  .nav-law-links.active {
+    display: flex !important;
+  }
+
+  .nav-law-links li {
+    width: 100%;
+  }
+
+  .nav-law-links li a {
+    display: block;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+  }
+
+  .nav-law-links li a.btn-docket-action {
+    text-align: center;
+    margin-top: 0.5rem;
+  }
+
   .hero-law-grid { grid-template-columns: 1fr; }
   .law-footer-grid { grid-template-columns: 1fr 1fr; }
   .judicial-stats-row { grid-template-columns: 1fr; }
@@ -492,6 +551,6 @@ a {
 }
 
 @media (max-width: 600px) {
+  .judicial-stats-row { grid-template-columns: 1fr; }
   .law-footer-grid { grid-template-columns: 1fr; }
-  .nav-law-links { display: none; }
 }

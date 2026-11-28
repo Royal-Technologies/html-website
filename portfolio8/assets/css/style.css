@@ -465,7 +465,60 @@ a {
   color: var(--charity-yellow);
 }
 
+.mobile-toggle {
+  display: none;
+  background: var(--charity-yellow);
+  border: 1px solid #000;
+  color: #000;
+  font-size: 1.25rem;
+  width: 42px;
+  height: 42px;
+  border-radius: 8px;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
 @media (max-width: 900px) {
+  .header-flex { position: relative; }
+  .mobile-toggle { display: flex; }
+
+  .charity-nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #ffffff;
+    border: 1px solid var(--charity-border);
+    border-radius: 8px;
+    padding: 1.25rem;
+    flex-direction: column;
+    gap: 0.85rem;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+    z-index: 1000;
+    margin-top: 0.5rem;
+  }
+
+  .charity-nav-links.active {
+    display: flex !important;
+  }
+
+  .charity-nav-links li {
+    width: 100%;
+  }
+
+  .charity-nav-links li a {
+    display: block;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #f3f4f6;
+  }
+
+  .charity-nav-links li a.btn-yellow-solid {
+    text-align: center;
+  }
+
   .hero-charity-grid { grid-template-columns: 1fr; }
   .model-columns { grid-template-columns: 1fr; }
   .charity-footer-grid { grid-template-columns: 1fr 1fr; }
@@ -475,5 +528,4 @@ a {
 @media (max-width: 600px) {
   .hero-stats-row { grid-template-columns: 1fr; }
   .charity-footer-grid { grid-template-columns: 1fr; }
-  .charity-nav-links { display: none; }
 }

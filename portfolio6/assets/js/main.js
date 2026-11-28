@@ -1,35 +1,48 @@
 /**
- * Portfolio 6: Election War-Room JS
- * Live Election Countdown & Voter Form
+ * Portfolio 6: High-Stakes Action Petition Funnel
+ * Mobile Navigation Toggle & Interactive Pledge
  */
+
 document.addEventListener('DOMContentLoaded', () => {
-  // Simple Countdown Timer simulation
-  let days = 14, hours = 8, minutes = 45, seconds = 30;
+  const mobileToggle = document.getElementById('mobileToggle');
+  const navMenu = document.getElementById('navMenu');
 
-  const timerEl = document.getElementById('liveTimer');
-  if (timerEl) {
-    setInterval(() => {
-      seconds--;
-      if (seconds < 0) { seconds = 59; minutes--; }
-      if (minutes < 0) { minutes = 59; hours--; }
-      if (hours < 0) { hours = 23; days--; }
+  if (mobileToggle && navMenu) {
+    mobileToggle.addEventListener('click', (e) => {
+      e.stopPropagation();
+      navMenu.classList.toggle('active');
+      const icon = mobileToggle.querySelector('i');
+      if (icon) {
+        if (navMenu.classList.contains('active')) {
+          icon.classList.remove('fa-bars');
+          icon.classList.add('fa-xmark');
+        } else {
+          icon.classList.remove('fa-xmark');
+          icon.classList.add('fa-bars');
+        }
+      }
+    });
 
-      timerEl.innerHTML = `
-        <span class="timer-unit">${days} দিন</span> :
-        <span class="timer-unit">${hours} ঘণ্টা</span> :
-        <span class="timer-unit">${minutes} মি.</span> :
-        <span class="timer-unit">${seconds} সে.</span>
-      `;
-    }, 1000);
-  }
+    navMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navMenu.classList.remove('active');
+        const icon = mobileToggle.querySelector('i');
+        if (icon) {
+          icon.classList.remove('fa-xmark');
+          icon.classList.add('fa-bars');
+        }
+      });
+    });
 
-  // Voter Slip Lookup form
-  const slipForm = document.getElementById('slipForm');
-  if (slipForm) {
-    slipForm.addEventListener('submit', (e) => {
-      e.preventDefault();
-      alert('আপনার তথ্য গৃহীত হয়েছে। আমাদের কেন্দ্রীয় কন্ট্রোল রুম থেকে কিছুক্ষণের মধ্যে SMS করে আপনার কেন্দ্র ও ভোটার ক্রমিক নম্বর জানিয়ে দেওয়া হবে।');
-      slipForm.reset();
+    document.addEventListener('click', (e) => {
+      if (!navMenu.contains(e.target) && !mobileToggle.contains(e.target)) {
+        navMenu.classList.remove('active');
+        const icon = mobileToggle.querySelector('i');
+        if (icon) {
+          icon.classList.remove('fa-xmark');
+          icon.classList.add('fa-bars');
+        }
+      }
     });
   }
 });

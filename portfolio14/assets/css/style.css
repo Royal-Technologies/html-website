@@ -462,7 +462,66 @@ a {
   color: var(--oxford-gold-light);
 }
 
+.mobile-toggle {
+  display: none;
+  background: var(--oxford-navy);
+  border: 1px solid var(--oxford-gold);
+  color: var(--oxford-gold);
+  font-size: 1.25rem;
+  width: 42px;
+  height: 42px;
+  border-radius: 4px;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.mobile-toggle:hover {
+  background: var(--oxford-crimson);
+  color: #fff;
+}
+
 @media (max-width: 950px) {
+  .oxford-header-inner { position: relative; }
+  .mobile-toggle { display: flex; }
+
+  .nav-oxford-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #ffffff;
+    border: 2px solid var(--oxford-border);
+    border-radius: 6px;
+    padding: 1.5rem;
+    flex-direction: column;
+    gap: 0.85rem;
+    box-shadow: 0 15px 35px rgba(11, 25, 44, 0.12);
+    z-index: 1000;
+    margin-top: 0.5rem;
+  }
+
+  .nav-oxford-links.active {
+    display: flex !important;
+  }
+
+  .nav-oxford-links li {
+    width: 100%;
+  }
+
+  .nav-oxford-links li a {
+    display: block;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid var(--oxford-border);
+  }
+
+  .nav-oxford-links li a.btn-fellowship {
+    text-align: center;
+    margin-top: 0.5rem;
+  }
+
   .hero-oxford-grid { grid-template-columns: 1fr; }
   .campus-showcase-row { grid-template-columns: 1fr; }
   .oxford-footer-grid { grid-template-columns: 1fr 1fr; }
@@ -472,5 +531,4 @@ a {
 @media (max-width: 600px) {
   .endowment-stats-row { grid-template-columns: 1fr; }
   .oxford-footer-grid { grid-template-columns: 1fr; }
-  .nav-oxford-links { display: none; }
 }

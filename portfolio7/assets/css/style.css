@@ -461,7 +461,61 @@ a {
   color: var(--gold);
 }
 
+.mobile-toggle {
+  display: none;
+  background: rgba(22, 27, 34, 0.9);
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  font-size: 1.25rem;
+  width: 42px;
+  height: 42px;
+  border-radius: 4px;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.mobile-toggle:hover {
+  background: var(--gold);
+  color: #0d1117;
+}
+
 @media (max-width: 900px) {
+  .museum-nav { position: relative; }
+  .mobile-toggle { display: flex; }
+
+  .nav-museum-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #161b22;
+    border: 1px solid rgba(212, 175, 55, 0.4);
+    border-radius: 6px;
+    padding: 1.25rem;
+    flex-direction: column;
+    gap: 0.85rem;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.6);
+    z-index: 1000;
+    margin-top: 0.5rem;
+  }
+
+  .nav-museum-links.active {
+    display: flex !important;
+  }
+
+  .nav-museum-links li {
+    width: 100%;
+  }
+
+  .nav-museum-links li a {
+    display: block;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.15);
+  }
+
   .timeline-spine { left: 20px; }
   .milestone-item { grid-template-columns: 1fr; gap: 1.5rem; padding-left: 45px; }
   .milestone-item:nth-child(even) .milestone-card { order: 1; }
@@ -472,5 +526,4 @@ a {
 
 @media (max-width: 600px) {
   .footer-museum-grid { grid-template-columns: 1fr; }
-  .nav-museum-links { display: none; }
 }

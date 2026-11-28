@@ -23,11 +23,20 @@
         <span>তৃণমূল ইউনিয়ন পরিষদ চেয়ারম্যান পদপ্রার্থী</span>
       </div>
 
-      <div>
-        <a href="tel:01552333272" style="background: var(--terracotta); color: #fff; padding: 0.6rem 1.2rem; border-radius: 8px; font-weight: 700;">
-          <i class="fa-solid fa-phone"></i> চেয়ারম্যান কল: 01552333272
-        </a>
-      </div>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <ul class="ward-nav-menu" id="navMenu">
+        <li><a href="#wards">ওয়ার্ডভিত্তিক তথ্য</a></li>
+        <li><a href="#services">জরুরি সেবা</a></li>
+        <li><a href="#contact">যোগাযোগ</a></li>
+        <li>
+          <a href="tel:01552333272" class="btn-chair-call">
+            <i class="fa-solid fa-phone"></i> ০১৫৫২৩৩৩২৭২
+          </a>
+        </li>
+      </ul>
     </div>
   </header>
 
@@ -142,5 +151,6 @@
       document.getElementById('wardCoord').innerText = wardData[num].coord;
     }
   </script>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>

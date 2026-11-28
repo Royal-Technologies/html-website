@@ -1,41 +1,28 @@
 /**
- * Portfolio 2: Smart City Mayor Dashboard JS
+ * Portfolio 2: Civic OS & Dashboard
+ * Sidebar off-canvas toggle on mobile and ticket interactions
  */
+
 document.addEventListener('DOMContentLoaded', () => {
-  // Mobile Nav Toggle
-  const navToggle = document.getElementById('navToggle');
-  const navLinks = document.getElementById('navLinks');
-  if (navToggle && navLinks) {
-    navToggle.addEventListener('click', () => {
-      navLinks.classList.toggle('show');
+  const toggleBtn = document.getElementById('mobileSidebarToggle');
+  const sidebar = document.querySelector('.sidebar');
+  const backdrop = document.getElementById('sidebarBackdrop');
+
+  if (toggleBtn && sidebar && backdrop) {
+    toggleBtn.addEventListener('click', () => {
+      sidebar.classList.toggle('open');
+      backdrop.classList.toggle('active');
     });
-  }
 
-  // Helpdesk Form Submit
-  const helpdeskForm = document.getElementById('helpdeskForm');
-  if (helpdeskForm) {
-    helpdeskForm.addEventListener('submit', (e) => {
-      e.preventDefault();
-      alert('আপনার অভিযোগ/আবেদন মেয়রের ডিজিটাল হেল্পডেস্কে জমা হয়েছে। ট্র্যাকিং আইডি SMS এর মাধ্যমে পাঠানো হবে।');
-      helpdeskForm.reset();
+    backdrop.addEventListener('click', () => {
+      sidebar.classList.remove('open');
+      backdrop.classList.remove('active');
     });
-  }
 
-  // Quick Service Filter / Search
-  const searchInput = document.getElementById('serviceSearch');
-  const serviceCards = document.querySelectorAll('.service-card');
-
-  if (searchInput) {
-    searchInput.addEventListener('input', (e) => {
-      const query = e.target.value.toLowerCase().trim();
-      serviceCards.forEach(card => {
-        const title = card.querySelector('h3').textContent.toLowerCase();
-        const desc = card.querySelector('p').textContent.toLowerCase();
-        if (title.includes(query) || desc.includes(query)) {
-          card.style.display = 'block';
-        } else {
-          card.style.display = 'none';
-        }
+    sidebar.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        sidebar.classList.remove('open');
+        backdrop.classList.remove('active');
       });
     });
   }

@@ -439,7 +439,66 @@ a {
   color: var(--term-amber);
 }
 
+.mobile-toggle {
+  display: none;
+  background: var(--term-card);
+  border: 1px solid var(--term-border);
+  color: var(--term-amber);
+  font-size: 1.25rem;
+  width: 42px;
+  height: 42px;
+  border-radius: 4px;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.mobile-toggle:hover {
+  background: var(--term-amber);
+  color: #000;
+}
+
 @media (max-width: 950px) {
+  .header-inner-term { position: relative; }
+  .mobile-toggle { display: flex; }
+
+  .term-nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #0f1624;
+    border: 1px solid var(--term-border);
+    border-radius: 6px;
+    padding: 1.5rem;
+    flex-direction: column;
+    gap: 0.85rem;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.7);
+    z-index: 1000;
+    margin-top: 0.5rem;
+  }
+
+  .term-nav-links.active {
+    display: flex !important;
+  }
+
+  .term-nav-links li {
+    width: 100%;
+  }
+
+  .term-nav-links li a {
+    display: block;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+  }
+
+  .term-nav-links li a.btn-terminal-action {
+    text-align: center;
+    margin-top: 0.5rem;
+  }
+
   .hero-term-grid { grid-template-columns: 1fr; }
   .term-footer-grid { grid-template-columns: 1fr 1fr; }
   .macro-metrics-row { grid-template-columns: 1fr 1fr; }
@@ -449,5 +508,4 @@ a {
 @media (max-width: 600px) {
   .macro-metrics-row { grid-template-columns: 1fr; }
   .term-footer-grid { grid-template-columns: 1fr; }
-  .term-nav-links { display: none; }
 }

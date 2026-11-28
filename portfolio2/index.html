@@ -51,9 +51,12 @@
   <div class="main-wrapper">
     <!-- Dashboard Topbar -->
     <header class="dashboard-topbar">
-      <div class="topbar-left">
+      <div class="topbar-left" style="display: flex; align-items: center; gap: 0.85rem;">
+        <button class="mobile-sidebar-toggle" id="mobileSidebarToggle" aria-label="Toggle navigation menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
         <span class="status-badge"><i class="fa-solid fa-circle-dot"></i> নগর গভর্নেন্স ওএস লাইভ</span>
-        <span style="font-size: 0.88rem; color: #64748b;">
+        <span style="font-size: 0.88rem; color: #64748b;" class="topbar-aqi">
           <i class="fa-solid fa-wind text-info"></i> বাতাসের মান (AQI): <strong>৬৫ (পরিমিত)</strong>
         </span>
       </div>
@@ -62,6 +65,7 @@
         <span><i class="fa-solid fa-shield-halved text-success"></i> শতভাগ দুর্নীতিমুক্ত ওয়ান-স্টপ সিটিজেন সেবা</span>
       </div>
     </header>
+    <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
 
     <!-- Main Content Body -->
     <main class="dashboard-body">
@@ -263,5 +267,6 @@
     </footer>
   </div>
 
+  <script src="assets/js/main.js"></script>
 </body>
 </html>

@@ -26,7 +26,11 @@
         </div>
       </a>
 
-      <ul class="nav-items">
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <ul class="nav-items" id="navMenu">
         <li><a href="#home">হোম</a></li>
         <li><a href="#manifesto">আন্দোলনের আদর্শ</a></li>
         <li><a href="#leader">নেতার জীবনালেখ্য</a></li>
@@ -197,6 +201,7 @@
     </div>
   </footer>
 
+  <script src="assets/js/main.js"></script>
   <script>
     window.addEventListener('scroll', () => {
       const nav = document.getElementById('cinemaNav');
