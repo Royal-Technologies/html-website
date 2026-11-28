@@ -64,6 +64,16 @@ A collection of modern, responsive, and production-ready static HTML websites de
 | 54 | **ngo1** (HopeHorizon) | Global Humanitarian Aid & Disaster Relief (আন্তর্জাতিক মানবিক সহায়তা ও দুর্যোগ ত্রাণ চ্যারিটি) | [Preview ngo1](https://royal-technologies.github.io/html-website/ngo1/) |
 | 55 | **green1** (EcoRoots Earth) | Rainforest & Wildlife Conservation (রেইনফরেস্ট রিস্টোরেশন ও বন্যপ্রাণী সংরক্ষণ সংস্থা) | [Preview green1](https://royal-technologies.github.io/html-website/green1/) |
 | 56 | **ngo2** (PureWater Life) | Global Clean Water & Solar Well Foundation (বিশুদ্ধ খাবার পানি ও সোলার গভীর নলকূপ ফাউন্ডেশন) | [Preview ngo2](https://royal-technologies.github.io/html-website/ngo2/) |
+| 57 | **portfolio1** | Member of Parliament & National Statesman Portal (জাতীয় সংসদ সদস্য পদপ্রার্থী ও জননেতা) | [Preview portfolio1](https://royal-technologies.github.io/html-website/portfolio1/) |
+| 58 | **portfolio2** | Smart City Mayor & Citizen Dashboard (সিটি কর্পোরেশন / পৌর মেয়র ও নাগরিক সেবা ড্যাশবোর্ড) | [Preview portfolio2](https://royal-technologies.github.io/html-website/portfolio2/) |
+| 59 | **portfolio3** | Grassroots Rural Union Council (ইউনিয়ন পরিষদ চেয়ারম্যান ও গ্রামীণ কৃষক কল্যাণ) | [Preview portfolio3](https://royal-technologies.github.io/html-website/portfolio3/) |
+| 60 | **portfolio4** | Youth Leadership & Future Digital Governance [English] (তারুণ্যের নেতৃত্ব ও আইটি ইনকিউবেশন) | [Preview portfolio4](https://royal-technologies.github.io/html-website/portfolio4/) |
+| 61 | **portfolio5** | Women Leadership & Social Empowerment (নারী জনপ্রতিনিধি ও সামাজিক উন্নয়ন ম্যাগাজিন) | [Preview portfolio5](https://royal-technologies.github.io/html-website/portfolio5/) |
+| 62 | **portfolio6** | Election War-Room & High-Conversion Campaign (নির্বাচনী কন্ট্রোল রুম, ভোটার স্লিপ ও ব্যালট গাইড) | [Preview portfolio6](https://royal-technologies.github.io/html-website/portfolio6/) |
+| 63 | **portfolio7** | Veteran Statesman & Historic Legacy Timeline (প্রবীণ জননেতা ও আজীবন সংগ্রামের প্রামাণ্য ইতিহাস) | [Preview portfolio7](https://royal-technologies.github.io/html-website/portfolio7/) |
+| 64 | **portfolio8** | Philanthropist & Humanitarian Welfare Portal (সমাজসেবক, দানবীর ও ফ্রি স্বাস্থ্য-শিক্ষা ট্রাস্ট) | [Preview portfolio8](https://royal-technologies.github.io/html-website/portfolio8/) |
+| 65 | **portfolio9** | Policy Maker & Public Intellectual (অর্থনীতিবিদ, পাবলিক পলিসি পেপারস ও কলাম সমগ্র) | [Preview portfolio9](https://royal-technologies.github.io/html-website/portfolio9/) |
+| 66 | **portfolio10** | Global Vision & Digital Reformer [English] (আন্তর্জাতিক কূটনীতি, স্মার্ট ডেল্টা ২০৩৫ ও সাইবার গভর্নেন্স) | [Preview portfolio10](https://royal-technologies.github.io/html-website/portfolio10/) |
 
 ---
 

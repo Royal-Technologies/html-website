@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>নির্বাচনী কন্ট্রোল রুম ও প্রচার পোর্টাল — বিজয়ের ডাক</title>
+  <meta name="description" content="আসন্ন নির্বাচনের লাইভ কাউন্টডাউন, ভোটার গাইড, ব্যালট পেপারে সিল মারার নিয়ম ও কেন্দ্রীয় নির্বাচনী কন্ট্রোল রুম।">
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='50' fill='%23dc2626'/><polygon points='40,25 70,50 40,75' fill='%23ffffff'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Countdown Bar -->
+  <div class="countdown-bar">
+    <div class="container countdown-inner">
+      <span><i class="fa-solid fa-fire text-warning"></i> ভোটগ্রহণের আর বাকি মাত্র:</span>
+      <div class="timer-box" id="liveTimer">
+        <span class="timer-unit">১৪ দিন</span> :
+        <span class="timer-unit">০৮ ঘণ্টা</span> :
+        <span class="timer-unit">৪৫ মি.</span> :
+        <span class="timer-unit">৩০ সে.</span>
+      </div>
+      <span>ভোটকেন্দ্র হেল্পলাইন: <strong>01552333272</strong></span>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        <div class="brand-symbol"><i class="fa-solid fa-check-to-slot"></i></div>
+        <div>
+          <h2>কেন্দ্রীয় নির্বাচন পরিচালনা কমিটি</h2>
+          <span>উন্নয়ন, সততা ও পরিবর্তনের ডাক</span>
+        </div>
+      </a>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#home">হোম</a></li>
+          <li><a href="#guide">ভোট দেওয়ার নিয়ম</a></li>
+          <li><a href="#pledges">১০ নির্বাচনী অঙ্গীকার</a></li>
+          <li><a href="#slip">ভোটার স্লিপ খুঁজুন</a></li>
+          <li><a href="#volunteer" style="color: var(--primary);">পোলিং এজেন্ট সাইনআপ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div>
+        <span style="background: #fef2f2; color: var(--primary); padding: 0.35rem 0.85rem; border-radius: 20px; font-weight: 700; font-size: 0.85rem; display: inline-block; margin-bottom: 1rem;">
+          <i class="fa-solid fa-bullhorn"></i> আপনার একটি মূল্যবান ভোট বদলে দেবে আগামী পাঁচ বছর
+        </span>
+        <h1>সততা ও উন্নয়নের পক্ষে <span>একটি সঠিক সিল</span>, গড়ে তুলবে নতুন সম্ভাবনা</h1>
+
+        <!-- Symbol Spotlight -->
+        <div class="symbol-spotlight">
+          <div class="symbol-big-icon">
+            <i class="fa-solid fa-dove"></i>
+          </div>
+          <div class="symbol-desc">
+            <h3>আমাদের মার্কা: শান্তির প্রতীক</h3>
+            <p>ব্যালট পেপারে শান্তির প্রতীকের ঘরে সিল মেরে বিপুল ভোটে বিজয়ী করুন।</p>
+          </div>
+        </div>
+
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+          <a href="#guide" style="background: var(--primary); color: #fff; padding: 0.85rem 1.8rem; border-radius: 8px; font-weight: 700;">
+            <i class="fa-solid fa-stamp"></i> ভোট দেওয়ার সঠিক নিয়ম
+          </a>
+          <a href="#slip" style="border: 2px solid var(--primary); color: var(--primary); padding: 0.85rem 1.8rem; border-radius: 8px; font-weight: 700;">
+            <i class="fa-solid fa-address-card"></i> ভোটার স্লিপ জানুন
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-img-wrap">
+        <img src="assets/images/rally.jpg" alt="নির্বাচনী বিশাল জনসমাবেশ">
+      </div>
+    </div>
+  </section>
+
+  <!-- Ballot Guide Section -->
+  <section class="section" id="guide">
+    <div class="container">
+      <div class="section-head">
+        <span style="color: var(--primary); font-weight: 700; font-size: 0.9rem;">সচেতন ভোটার গাইড</span>
+        <h2>ব্যালট পেপারে সঠিক সিল মারার ৩টি নিয়ম</h2>
+        <p style="color: #64748b;">আপনার মহামূল্যবান ভোটটি যাতে কোনো ভুলে বাতিল না হয়, সেজন্য নিচের ধাপগুলো অনুসরণ করুন:</p>
+      </div>
+
+      <div class="ballot-guide-grid">
+        <div class="guide-step-card">
+          <div class="step-badge">১</div>
+          <h3>মার্কার ঘরের ভেতরে সিল দিন</h3>
+          <p>রাবার স্ট্যাম্পটি কালিতে ডুবিয়ে শান্তির প্রতীকের ঘরের ঠিক মাঝখানে সুস্পষ্টভাবে চাপ দিন। দাগের বাইরে যেন না যায়।</p>
+        </div>
+
+        <div class="guide-step-card">
+          <div class="step-badge">২</div>
+          <h3>লম্বালম্বিভাবে ব্যালট ভাঁজ করুন</h3>
+          <p>সিল মারার পর কালি যাতে অন্য প্রতীকের ঘরে না লাগে, সেজন্য ব্যালট পেপারটি লম্বালম্বিভাবে সতর্কতার সাথে ভাঁজ করুন।</p>
+        </div>
+
+        <div class="guide-step-card">
+          <div class="step-badge">৩</div>
+          <h3>স্বচ্ছ ব্যালট বাক্সে ফেলুন</h3>
+          <p>ভোটকক্ষের সামনে পোলিং অফিসারের সামনে রাখা নির্ধারিত স্বচ্ছ ব্যালট বাক্সে নিজ হাতে ব্যালটটি ফেলুন।</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Voter Slip Lookup Box -->
+  <section class="section" style="background: #f8fafc;" id="slip">
+    <div class="container">
+      <div class="voter-lookup-box">
+        <h2>আপনার ভোটকেন্দ্র ও ভোটার নম্বর জানেন তো?</h2>
+        <p>ভোটের দিন লাইনে দাঁড়িয়ে ভোগান্তি এড়াতে এখনই আপনার জাতীয় পরিচয়পত্র (NID) নম্বর দিয়ে ভোটার স্লিপের তথ্য জেনে নিন।</p>
+
+        <form id="slipForm" style="max-width: 650px; margin: 0 auto; display: flex; gap: 0.75rem; flex-wrap: wrap;">
+          <input type="text" placeholder="আপনার NID বা ভোটার নম্বর" style="flex: 1 1 220px; padding: 0.85rem 1rem; border-radius: 8px; border: none; font-size: 1rem;" required>
+          <input type="tel" placeholder="মোবাইল নম্বর" style="flex: 1 1 180px; padding: 0.85rem 1rem; border-radius: 8px; border: none; font-size: 1rem;" required>
+          <button type="submit" style="background: var(--primary); color: #fff; border: none; padding: 0.85rem 1.8rem; border-radius: 8px; font-weight: 700; cursor: pointer;">
+            তথ্য পাঠিয়ে দিন <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>কেন্দ্রীয় নির্বাচন কন্ট্রোল রুম</h3>
+          <p>সুষ্ঠু, নিরপেক্ষ ও উৎসবমুখর পরিবেশে জনগণের ভোটাধিকার প্রতিষ্ঠায় দিনরাত কাজ করে যাচ্ছে আমাদের নির্বাচন মনিটরিং সেল।</p>
+        </div>
+
+        <div>
+          <h3>ক্যাম্পেইন লিঙ্ক</h3>
+          <ul style="list-style: none;">
+            <li style="margin-bottom: 0.5rem;"><a href="#home">প্রধান পাতা</a></li>
+            <li style="margin-bottom: 0.5rem;"><a href="#guide">ভোট দেওয়ার গাইড</a></li>
+            <li style="margin-bottom: 0.5rem;"><a href="#slip">ভোটার স্লিপ সেল</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>ভোটার সহায়তা</h3>
+          <ul style="list-style: none;">
+            <li style="margin-bottom: 0.5rem;"><a href="#">কেন্দ্র তালিকা ডাউনলোড</a></li>
+            <li style="margin-bottom: 0.5rem;"><a href="#">নির্বাচনী আচরণবিধি</a></li>
+            <li style="margin-bottom: 0.5rem;"><a href="#">জরুরি কন্ট্রোল সেল</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>কন্ট্রোল রুমের ঠিকানা</h3>
+          <p><i class="fa-solid fa-location-dot"></i> D - 408, Housing Estate, Kushtia</p>
+          <p><i class="fa-solid fa-phone"></i> হটলাইন: 01552333272</p>
+          <p><i class="fa-solid fa-envelope"></i> ইমেইল: info@royaltechbd.com</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; ২০২৬ কেন্দ্রীয় নির্বাচন পরিচালনা পরিষদ। সর্বস্বত্ব সংরক্ষিত। | Powered by <a href="https://www.royaltechbd.com/" target="_blank" style="color: #f87171; font-weight: 600;">Royal Technologies</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
