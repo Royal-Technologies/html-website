@@ -1,0 +1,760 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Royal Estate — Architectural Living Reimagined</title>
+    <meta name="description" content="Explore sky penthouses above the clouds, architectural pool villas, and verified Dubai residences curated by Royal Estate." />
+
+    <!-- Google Fonts: Fraunces, Pinyon Script, Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Outfit:wght@300;400;500;600;700;800&family=Pinyon+Script&display=swap" rel="stylesheet" />
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" />
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <!-- Top scroll progress indicator -->
+    <div id="progress" aria-hidden="true"></div>
+    <!-- Subtle pointer cursor aura (desktop fine pointers) -->
+    <div id="glow" aria-hidden="true"></div>
+
+    <!-- Preloader -->
+    <div id="loader" role="status" aria-label="Loading Royal Estate">
+      <div class="l-in">
+        <div class="l-brand">Royal <em>Estate</em></div>
+        <div class="l-sub">Curating signature architectural residences above the horizon…</div>
+        <div class="l-bar"><div class="l-fill" id="loadFill"></div></div>
+        <div class="l-num"><span id="loadNum">0</span>%</div>
+        <button type="button" class="l-skip" id="skipLoaderBtn">Enter Experience →</button>
+      </div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="nav" id="topnav">
+      <div class="nav-in">
+        <a class="brand" href="#top" aria-label="Royal Estate Home">
+          Royal<span class="dot">.</span> <small>ESTATE</small>
+        </a>
+
+        <nav class="links" aria-label="Primary Navigation">
+          <a href="#clouds">Sky Living</a>
+          <a href="#getaway">Getaway</a>
+          <a href="#collection">Collection</a>
+          <a href="#dubai">Dubai</a>
+          <a href="#nature">Nature</a>
+          <a href="#visit">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button type="button" class="icon-pill" id="savedNavBtn" title="View Saved Shortlist" aria-label="View Saved Properties">
+            <i class="bi bi-heart-fill"></i>
+            <span id="savedCount">0</span>
+          </button>
+
+          <button type="button" class="icon-pill" id="themeToggle" title="Toggle Light or Dark Theme" aria-label="Toggle color theme">
+            <i class="bi bi-moon-stars-fill" id="themeIcon"></i>
+          </button>
+
+          <a class="btn btn-pink nav-cta magnetic" href="#visit">Book a Visit</a>
+
+          <button type="button" id="menuBtn" aria-label="Open Navigation Menu" aria-expanded="false" aria-controls="mobileMenu">
+            <i class="bi bi-list"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Responsive Mobile Drawer -->
+      <div id="mobileMenu" aria-hidden="true">
+        <a href="#clouds">Sky Living</a>
+        <a href="#getaway">The Getaway</a>
+        <a href="#collection">Curated Collection</a>
+        <a href="#gallery">Interior Stories</a>
+        <a href="#dubai">Dubai Portal</a>
+        <a href="#nature">Green Living</a>
+        <a href="#visit">Experience Center</a>
+        <div class="mobile-menu-foot">
+          <a class="btn btn-pink" href="#visit" style="width:100%">Schedule Private Viewing</a>
+        </div>
+      </div>
+    </header>
+    <div id="navBackdrop" class="nav-backdrop" aria-hidden="true"></div>
+
+    <main id="top">
+      <!-- ============ HERO SLIDER ============ -->
+      <section class="hero" aria-label="Featured Architectural Showcase">
+        <div class="hero-top">
+          <h2 data-split>Real Estate, <em>reimagined</em> in motion</h2>
+          <div class="hero-tags">
+            <span>Sky Residences</span>
+            <span>Private Pool Villas</span>
+            <span>Dubai Collection</span>
+          </div>
+        </div>
+
+        <div class="stage-wrap">
+          <div class="stage-glow" id="stageGlow"></div>
+          <div class="stage" id="stage">
+            <!-- Crossfading Photography Slides -->
+            <article class="slide active" data-tone="clouds">
+              <div class="bg"><img src="images/hero-sky-clouds.jpg" alt="Glass skyscraper penthouse tower rising above sunlit clouds" fetchpriority="high" /></div>
+              <div class="veil"></div>
+            </article>
+            <article class="slide" data-tone="dark">
+              <div class="bg"><img src="images/villa-cantilever-dusk.jpg" alt="Modern cantilevered villa illuminated at twilight with manicured green lawn" loading="lazy" /></div>
+              <div class="veil"></div>
+            </article>
+            <article class="slide" data-tone="dark">
+              <div class="bg"><img src="images/dubai-skyline-water.jpg" alt="Dubai waterfront skyline and luxury towers across tranquil blue water" loading="lazy" /></div>
+              <div class="veil"></div>
+            </article>
+            <article class="slide" data-tone="dark">
+              <div class="bg"><img src="images/nature-sunset-residences.jpg" alt="Eco-luxury residential building glowing warmly during golden hour sunset" loading="lazy" /></div>
+              <div class="veil"></div>
+            </article>
+
+            <!-- Active Slide Content Layer -->
+            <div class="content-layer" id="contentLayer">
+              <div class="eyebrow" id="heroEyebrow" data-canim>Sky Residences • 68th Floor</div>
+              <h1 id="heroTitle" class="h-clouds" data-canim>Above<br />the Clouds</h1>
+              <p class="sub" id="heroSub" data-canim>Elevated far beyond the city clamor — where every morning opens into panoramic cloudline serenity.</p>
+              <div class="cta-row" data-canim>
+                <a class="btn btn-pink magnetic" id="cta1" href="#collection">Explore Collection</a>
+                <a class="btn btn-light magnetic" id="cta2" href="#clouds">Discover Sky Living</a>
+              </div>
+            </div>
+
+            <!-- Interactive Floating Property Cards -->
+            <button type="button" class="float-card fc-bl" id="fcBL" style="display:none">
+              <img src="images/villa-white-pool-lawn.jpg" alt="" />
+              <div><b></b><span></span></div>
+            </button>
+            <button type="button" class="float-card fc-br" id="fcBR">
+              <img src="images/penthouse-sky-living.jpg" alt="" />
+              <div><b>Crown Sky Penthouse</b><span>4,600 sq.ft • $1.85M</span></div>
+            </button>
+            <button type="button" class="float-card fc-tr" id="fcTR" style="display:none">
+              <div><b class="big"></b><span></span></div>
+            </button>
+
+            <!-- Stage UI Controls -->
+            <div class="stage-ui">
+              <div class="slide-count"><span id="curSlide">01</span> / 04</div>
+              <div class="bars" role="tablist" aria-label="Hero showcase slides">
+                <button type="button" class="bar on" data-go="0" aria-label="Slide 1: Above the Clouds"><i></i></button>
+                <button type="button" class="bar" data-go="1" aria-label="Slide 2: Perfect Getaway"><i></i></button>
+                <button type="button" class="bar" data-go="2" aria-label="Slide 3: Dubai Collection"><i></i></button>
+                <button type="button" class="bar" data-go="3" aria-label="Slide 4: Where Nature Becomes Home"><i></i></button>
+              </div>
+              <div class="arrows">
+                <button type="button" class="arrow" id="prevBtn" aria-label="Previous slide"><i class="bi bi-arrow-left"></i></button>
+                <button type="button" class="arrow" id="nextBtn" aria-label="Next slide"><i class="bi bi-arrow-right"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Multi-Criteria Search Bar -->
+        <form class="searchbar" id="searchBar" aria-label="Property Filter Search">
+          <label>
+            <span><i class="bi bi-geo-alt"></i> Location</span>
+            <select id="qArea">
+              <option value="all">All Locations</option>
+              <option value="gulshan">Gulshan</option>
+              <option value="banani">Banani</option>
+              <option value="purbachal">Purbachal</option>
+              <option value="dubai">Dubai</option>
+              <option value="coxsbazar">Cox's Bazar</option>
+            </select>
+          </label>
+          <label>
+            <span><i class="bi bi-building"></i> Residence Type</span>
+            <select id="qType">
+              <option value="all">All Types</option>
+              <option value="penthouse">Penthouse</option>
+              <option value="villa">Villa</option>
+              <option value="apartment">Apartment</option>
+            </select>
+          </label>
+          <label>
+            <span><i class="bi bi-currency-dollar"></i> Investment Budget</span>
+            <select id="qBudget">
+              <option value="all">Any Budget</option>
+              <option value="under500">Under $500K</option>
+              <option value="500to1200">$500K – $1.2M</option>
+              <option value="over1200">$1.2M+</option>
+            </select>
+          </label>
+          <button class="btn btn-ink magnetic" type="submit">Find Homes →</button>
+        </form>
+      </section>
+
+      <!-- Architectural Marquee -->
+      <div class="marquee" aria-hidden="true">
+        <div class="track" id="mqTrack">
+          <span>Above the Clouds <b>✦</b> Book Your Perfect Getaway <b>✦</b> Luxury Residences in Dubai <b>✦</b> Where Nature Becomes Home <b>✦</b> Sky Penthouses <b>✦</b> Private Pool Villas <b>✦</b></span>
+          <span>Above the Clouds <b>✦</b> Book Your Perfect Getaway <b>✦</b> Luxury Residences in Dubai <b>✦</b> Where Nature Becomes Home <b>✦</b> Sky Penthouses <b>✦</b> Private Pool Villas <b>✦</b></span>
+        </div>
+      </div>
+
+      <!-- ============ ACT 1 : SKY LIVING ============ -->
+      <section class="blk" id="clouds">
+        <div class="split">
+          <div class="img-frame tall" data-reveal>
+            <img class="parallax" data-speed="10" src="images/penthouse-sky-living.jpg" alt="Double-height penthouse salon with floor-to-ceiling windows overlooking the skyline" loading="lazy" />
+          </div>
+          <div>
+            <div class="kicker" data-reveal>Act 01 — Sky Living</div>
+            <h2 class="sec-title" data-reveal>Elevated <em>above the horizon</em></h2>
+            <p class="sec-lead" data-reveal>Inside our 68-story Crown Residences, every window frames a living gallery. Double-volume entertaining salons, biometric private elevator foyers, and cantilevered rooftop infinity pools place the city beneath your feet.</p>
+            <div class="mini-stats">
+              <div data-reveal><b>68</b><span>Tower Levels</span></div>
+              <div data-reveal><b>4,600</b><span>Sq.Ft Sky Duplex</span></div>
+              <div data-reveal><b>360°</b><span>Unbroken Horizon</span></div>
+            </div>
+            <div style="margin-top:28px" data-reveal>
+              <button type="button" class="btn btn-ink magnetic" data-jump-filter="penthouse">Filter Sky Penthouses</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ ACT 2 : GETAWAY + AUTO TABS ============ -->
+      <section class="blk" id="getaway">
+        <div class="kicker" data-reveal>Act 02 — The Getaway</div>
+        <div class="tabs-head-row">
+          <div>
+            <h2 class="sec-title" data-reveal>Book Your <em>Perfect Getaway</em></h2>
+            <p class="sec-lead" data-reveal>Select the architectural rhythm that fits your family — chapters transition automatically or pause on command.</p>
+          </div>
+          <button type="button" class="btn btn-ghost tab-pause-btn" id="tabPauseBtn" aria-pressed="false">
+            <i class="bi bi-pause-fill"></i> <span>Auto-Cycle On</span>
+          </button>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Lifestyle Chapters">
+          <button type="button" class="tab on" data-tab="0" role="tab" aria-selected="true">
+            <span class="lbl">Villa Sanctuary</span>
+            <i class="tf" aria-hidden="true"></i>
+          </button>
+          <button type="button" class="tab" data-tab="1" role="tab" aria-selected="false">
+            <span class="lbl">City Residence</span>
+            <i class="tf" aria-hidden="true"></i>
+          </button>
+          <button type="button" class="tab" data-tab="2" role="tab" aria-selected="false">
+            <span class="lbl">Sky Penthouse</span>
+            <i class="tf" aria-hidden="true"></i>
+          </button>
+        </div>
+
+        <div class="tab-panel on split" role="tabpanel">
+          <div class="img-frame"><img src="images/villa-white-pool-lawn.jpg" alt="Contemporary white poolside villa with manicured lawn and timber pergola" loading="lazy" /></div>
+          <div>
+            <h3 class="sec-title" style="font-size:clamp(1.6rem,3vw,2.15rem)">Your own lawn, <em>your own pool</em></h3>
+            <p class="sec-lead">Wake to morning birdsong across private courtyard gardens. Motorized glass walls erase the boundary between living salons and sunlit pool decks — so home feels like a permanent retreat.</p>
+            <div class="mini-stats">
+              <div><b>5 Beds</b><span>En-suite Suites</span></div>
+              <div><b>7,800</b><span>Sq.Ft Landscaped Lot</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel split" role="tabpanel">
+          <div class="img-frame"><img src="images/city-twilight-apartments.jpg" alt="Sculptural glass apartment facade glowing gently at twilight" loading="lazy" /></div>
+          <div>
+            <h3 class="sec-title" style="font-size:clamp(1.6rem,3vw,2.15rem)">Calm at the <em>urban core</em></h3>
+            <p class="sec-lead">Walkable to embassies, academies, and artisan cafés — yet acoustically sealed behind triple-glazed curtain walls that cocoon your evenings in warm, restorative silence.</p>
+            <div class="mini-stats">
+              <div><b>3–4 Beds</b><span>Corner Layouts</span></div>
+              <div><b>2,450+</b><span>Sq.Ft Floorplates</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel split" role="tabpanel">
+          <div class="img-frame"><img src="images/interior-double-height.jpg" alt="Architectural double-height salon with warm oak finishes and designer furniture" loading="lazy" /></div>
+          <div>
+            <h3 class="sec-title" style="font-size:clamp(1.6rem,3vw,2.15rem)">Distinctly <em>above all else</em></h3>
+            <p class="sec-lead">Twenty-foot acoustic timber ceilings, wine cellar galleries, and wraparound sky terraces. A Royal Estate penthouse is not merely square footage — it is an unmistakable generational address.</p>
+            <div class="mini-stats">
+              <div><b>Duplex</b><span>Double-Height Plan</span></div>
+              <div><b>Private</b><span>Rooftop Sky Terrace</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="family-strip" data-reveal>
+          <div class="ph"><img class="parallax" data-speed="12" src="images/family-estate-lawn.jpg" alt="Smiling family walking across the sunny lawn outside their modern timber and glass residence" loading="lazy" /></div>
+          <div class="quote">
+            <p>“Architecture matters most when it frames <em>generations of laughter</em> returning home each evening.”</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CURATED COLLECTION ============ -->
+      <section class="blk" id="collection">
+        <div class="collection-header">
+          <div>
+            <div class="kicker" data-reveal>Curated Portfolio</div>
+            <h2 class="sec-title" data-reveal>Residences <em>of Distinction</em></h2>
+          </div>
+          <div class="result-pill" id="resultCount">Showing 9 of 9 Residences</div>
+        </div>
+
+        <div class="filters" data-reveal role="group" aria-label="Collection category filters">
+          <button type="button" class="chip on" data-filter="all">All (9)</button>
+          <button type="button" class="chip" data-filter="villa">Villas</button>
+          <button type="button" class="chip" data-filter="apartment">Apartments</button>
+          <button type="button" class="chip" data-filter="penthouse">Penthouses</button>
+          <button type="button" class="chip" data-filter="dubai">Dubai Portfolio</button>
+          <button type="button" class="chip chip-saved" data-filter="saved">
+            <i class="bi bi-heart-fill"></i> Saved (<span id="chipSavedNum">0</span>)
+          </button>
+        </div>
+
+        <div class="grid" id="propGrid">
+          <!-- 1 -->
+          <article class="card" data-id="1" data-type="villa" data-area="purbachal" data-price="1150000" data-sqft="6400" data-beds="4" data-baths="5" data-status="Ready for Handover" data-title="Villa Noam Sanctuary" data-loc="Green Valley Enclave, Purbachal" data-desc="Inspired by Balinese courtyard sanctuaries, Villa Noam pairs a sunken limestone poolside lounge with full-height frameless glass sliders and mature tropical gardens.">
+            <div class="ph">
+              <img src="images/villa-tropical-lounge.jpg" alt="Villa Noam Sanctuary tropical courtyard pool residence at dusk" loading="lazy" />
+              <span class="tag">Villa • Resort Collection</span>
+              <button type="button" class="fav" aria-label="Save Villa Noam Sanctuary to shortlist"><i class="bi bi-heart"></i></button>
+            </div>
+            <div class="bd">
+              <h3>Villa Noam Sanctuary</h3>
+              <div class="loc"><i class="bi bi-geo-alt-fill"></i> Green Valley, Purbachal</div>
+              <div class="meta"><span><i class="bi bi-door-closed"></i> 4 Beds</span><span><i class="bi bi-droplet"></i> 5 Baths</span><span><i class="bi bi-arrows-fullscreen"></i> 6,400 sq.ft</span></div>
+              <div class="row"><div class="price">$1.15M <small>Turnkey</small></div><button type="button" class="view">Explore Residence →</button></div>
+            </div>
+          </article>
+
+          <!-- 2 -->
+          <article class="card" data-id="2" data-type="penthouse" data-area="gulshan" data-price="1850000" data-sqft="4600" data-beds="5" data-baths="6" data-status="Q4 2026 Handover" data-title="Crown Sky Penthouse" data-loc="Gulshan Avenue, Dhaka" data-desc="Spanning the 67th and 68th sky levels with a private express lift foyer, acoustic grand piano salon, gourmet chef pantry, and heated saltwater sky plunge pool.">
+            <div class="ph">
+              <img src="images/penthouse-sky-living.jpg" alt="Crown Sky Penthouse double-height glass salon" loading="lazy" />
+              <span class="tag">Penthouse • Sky Flagship</span>
+              <button type="button" class="fav" aria-label="Save Crown Sky Penthouse to shortlist"><i class="bi bi-heart"></i></button>
+            </div>
+            <div class="bd">
+              <h3>Crown Sky Penthouse</h3>
+              <div class="loc"><i class="bi bi-geo-alt-fill"></i> Gulshan Avenue</div>
+              <div class="meta"><span><i class="bi bi-door-closed"></i> 5 Beds</span><span><i class="bi bi-droplet"></i> 6 Baths</span><span><i class="bi bi-arrows-fullscreen"></i> 4,600 sq.ft</span></div>
+              <div class="row"><div class="price">$1.85M <small>Duplex</small></div><button type="button" class="view">Explore Residence →</button></div>
+            </div>
+          </article>
+
+          <!-- 3 -->
+          <article class="card" data-id="3" data-type="villa" data-area="banani" data-price="1650000" data-sqft="7100" data-beds="5" data-baths="6" data-status="Ready for Handover" data-title="Cantilever Twilight House" data-loc="Diplomatic Enclave, Banani" data-desc="Bold board-formed concrete and warm bronze cladding cantilevered over a manicured private lawn, complete with private cinema basement and rooftop terrace.">
+            <div class="ph">
+              <img src="images/villa-cantilever-dusk.jpg" alt="Cantilever Twilight House architectural facade" loading="lazy" />
+              <span class="tag">Villa • Signature</span>
+              <button type="button" class="fav" aria-label="Save Cantilever Twilight House to shortlist"><i class="bi bi-heart"></i></button>
+            </div>
+            <div class="bd">
+              <h3>Cantilever Twilight House</h3>
+              <div class="loc"><i class="bi bi-geo-alt-fill"></i> Banani Diplomatic Zone</div>
+              <div class="meta"><span><i class="bi bi-door-closed"></i> 5 Beds</span><span><i class="bi bi-droplet"></i> 6 Baths</span><span><i class="bi bi-arrows-fullscreen"></i> 7,100 sq.ft</span></div>
+              <div class="row"><div class="price">$1.65M <small>Freehold</small></div><button type="button" class="view">Explore Residence →</button></div>
+            </div>
+          </article>
+
+          <!-- 4 -->
+          <article class="card" data-id="4" data-type="apartment" data-area="purbachal" data-price="420000" data-sqft="2450" data-beds="3" data-baths="3" data-status="Move-in Ready" data-title="Nature Edge Residences" data-loc="Lakeview Precinct, Purbachal" data-desc="Biophilic corner residences offering wrap-around sky balconies overlooking 12 acres of landscaped parkland, solar micro-grid backup, and EV charging bays.">
+            <div class="ph">
+              <img src="images/city-twilight-apartments.jpg" alt="Nature Edge Residences modern glass balcony facade" loading="lazy" />
+              <span class="tag">Apartment • Green</span>
+              <button type="button" class="fav" aria-label="Save Nature Edge Residences to shortlist"><i class="bi bi-heart"></i></button>
+            </div>
+            <div class="bd">
+              <h3>Nature Edge Residences</h3>
+              <div class="loc"><i class="bi bi-geo-alt-fill"></i> Lakeview Precinct, Purbachal</div>
+              <div class="meta"><span><i class="bi bi-door-closed"></i> 3 Beds</span><span><i class="bi bi-droplet"></i> 3 Baths</span><span><i class="bi bi-arrows-fullscreen"></i> 2,450 sq.ft</span></div>
+              <div class="row"><div class="price">$420K <small>Move-In</small></div><button type="button" class="view">Explore Residence →</button></div>
+            </div>
+          </article>
+
+          <!-- 5 -->
+          <article class="card" data-id="5" data-type="villa" data-area="coxsbazar" data-price="980000" data-sqft="5300" data-beds="4" data-baths="5" data-status="Ready for Handover" data-title="Anatolia Horizon Villa" data-loc="Marine Drive, Cox's Bazar" data-desc="Cliffside coastal sanctuary featuring a 45-foot zero-edge infinity pool oriented directly toward sunset views over the Bay of Bengal.">
+            <div class="ph">
+              <img src="images/villa-ocean-infinity.jpg" alt="Anatolia Horizon Villa oceanfront infinity pool" loading="lazy" />
+              <span class="tag">Villa • Waterfront</span>
+              <button type="button" class="fav" aria-label="Save Anatolia Horizon Villa to shortlist"><i class="bi bi-heart"></i></button>
+            </div>
+            <div class="bd">
+              <h3>Anatolia Horizon Villa</h3>
+              <div class="loc"><i class="bi bi-geo-alt-fill"></i> Marine Drive, Cox's Bazar</div>
+              <div class="meta"><span><i class="bi bi-door-closed"></i> 4 Beds</span><span><i class="bi bi-droplet"></i> 5 Baths</span><span><i class="bi bi-arrows-fullscreen"></i> 5,300 sq.ft</span></div>
+              <div class="row"><div class="price">$980K <small>Managed</small></div><button type="button" class="view">Explore Residence →</button></div>
+            </div>
+          </article>
+
+          <!-- 6 -->
+          <article class="card" data-id="6" data-type="apartment" data-area="banani" data-price="640000" data-sqft="3080" data-beds="4" data-baths="4" data-status="Ready for Handover" data-title="Paradiso Terrace Suites" data-loc="Road 13, Banani" data-desc="Full-floor single-residence privacy featuring travertine stone foyers, cedar pergolas, smart KNX lighting automation, and private fitness pavilion access.">
+            <div class="ph">
+              <img src="images/resort-mountain-pool.jpg" alt="Paradiso Terrace Suites resort pool deck" loading="lazy" />
+              <span class="tag">Apartment • Full Floor</span>
+              <button type="button" class="fav" aria-label="Save Paradiso Terrace Suites to shortlist"><i class="bi bi-heart"></i></button>
+            </div>
+            <div class="bd">
+              <h3>Paradiso Terrace Suites</h3>
+              <div class="loc"><i class="bi bi-geo-alt-fill"></i> Road 13, Banani</div>
+              <div class="meta"><span><i class="bi bi-door-closed"></i> 4 Beds</span><span><i class="bi bi-droplet"></i> 4 Baths</span><span><i class="bi bi-arrows-fullscreen"></i> 3,080 sq.ft</span></div>
+              <div class="row"><div class="price">$640K <small>Turnkey</small></div><button type="button" class="view">Explore Residence →</button></div>
+            </div>
+          </article>
+
+          <!-- 7 -->
+          <article class="card" data-id="7" data-type="penthouse" data-area="dubai" data-price="2450000" data-sqft="5200" data-beds="4" data-baths="5" data-status="UAE Golden Visa Eligible" data-title="Palm Crescent Sky Villa" data-loc="Palm Jumeirah, Dubai" data-desc="Direct Arabian Gulf frontage on Palm Jumeirah's western crescent, offering private beach club access, sculptural pool deck, and UAE Golden Visa qualification.">
+            <div class="ph">
+              <img src="images/villa-azure-courtyard.jpg" alt="Palm Crescent Sky Villa private azure pool terrace in Dubai" loading="lazy" />
+              <span class="tag">Penthouse • Dubai</span>
+              <button type="button" class="fav" aria-label="Save Palm Crescent Sky Villa to shortlist"><i class="bi bi-heart"></i></button>
+            </div>
+            <div class="bd">
+              <h3>Palm Crescent Sky Villa</h3>
+              <div class="loc"><i class="bi bi-geo-alt-fill"></i> Palm Jumeirah, Dubai</div>
+              <div class="meta"><span><i class="bi bi-door-closed"></i> 4 Beds</span><span><i class="bi bi-droplet"></i> 5 Baths</span><span><i class="bi bi-arrows-fullscreen"></i> 5,200 sq.ft</span></div>
+              <div class="row"><div class="price">$2.45M <small>Golden Visa</small></div><button type="button" class="view">Explore Residence →</button></div>
+            </div>
+          </article>
+
+          <!-- 8 -->
+          <article class="card" data-id="8" data-type="villa" data-area="gulshan" data-price="1400000" data-sqft="5900" data-beds="5" data-baths="5" data-status="Ready for Handover" data-title="Kensington Timber Pavilion" data-loc="Park Road, Gulshan 2" data-desc="Crafted around a preserved heritage courtyard tree with Western red cedar slats, acoustic family lounge, and seamless indoor-outdoor dining pavilion.">
+            <div class="ph">
+              <img src="images/villa-forest-twilight.jpg" alt="Kensington Timber Pavilion modern architectural home" loading="lazy" />
+              <span class="tag">Villa • Heritage</span>
+              <button type="button" class="fav" aria-label="Save Kensington Timber Pavilion to shortlist"><i class="bi bi-heart"></i></button>
+            </div>
+            <div class="bd">
+              <h3>Kensington Timber Pavilion</h3>
+              <div class="loc"><i class="bi bi-geo-alt-fill"></i> Park Road, Gulshan 2</div>
+              <div class="meta"><span><i class="bi bi-door-closed"></i> 5 Beds</span><span><i class="bi bi-droplet"></i> 5 Baths</span><span><i class="bi bi-arrows-fullscreen"></i> 5,900 sq.ft</span></div>
+              <div class="row"><div class="price">$1.40M <small>Freehold</small></div><button type="button" class="view">Explore Residence →</button></div>
+            </div>
+          </article>
+
+          <!-- 9 -->
+          <article class="card" data-id="9" data-type="apartment" data-area="dubai" data-price="780000" data-sqft="2850" data-beds="3" data-baths="4" data-status="Q3 2026 Completion" data-title="Marina Harbor Residences" data-loc="Dubai Marina, Dubai" data-desc="High-yield waterfront apartments with uninterrupted marina berth panoramas, concierge valet, and flexible 60/40 developer milestone payment schedule.">
+            <div class="ph">
+              <img src="images/residence-timber-facade.jpg" alt="Marina Harbor Residences twilight timber and glass architecture" loading="lazy" />
+              <span class="tag">Apartment • Dubai</span>
+              <button type="button" class="fav" aria-label="Save Marina Harbor Residences to shortlist"><i class="bi bi-heart"></i></button>
+            </div>
+            <div class="bd">
+              <h3>Marina Harbor Residences</h3>
+              <div class="loc"><i class="bi bi-geo-alt-fill"></i> Dubai Marina, Dubai</div>
+              <div class="meta"><span><i class="bi bi-door-closed"></i> 3 Beds</span><span><i class="bi bi-droplet"></i> 4 Baths</span><span><i class="bi bi-arrows-fullscreen"></i> 2,850 sq.ft</span></div>
+              <div class="row"><div class="price">$780K <small>7.8% Yield</small></div><button type="button" class="view">Explore Residence →</button></div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Empty State when search matches 0 properties -->
+        <div class="empty-state" id="emptyState" hidden>
+          <i class="bi bi-search"></i>
+          <h3>No matching residences found</h3>
+          <p>Try broadening your budget range or resetting location filters to browse our complete Royal Estate portfolio.</p>
+          <button type="button" class="btn btn-pink" id="resetFiltersBtn">Reset All Filters</button>
+        </div>
+      </section>
+
+      <!-- ============ HORIZONTAL INTERIOR GALLERY ============ -->
+      <section class="hwrap" id="gallery" aria-label="Pinned Interior Architecture Gallery">
+        <div class="h-head">
+          <div class="h-head-flex">
+            <div>
+              <div class="kicker">Interior Stories</div>
+              <h2 class="sec-title" style="color:#f3efe6">Scroll through, <em>step inside</em></h2>
+              <p class="sec-lead">Walk effortlessly from double-volume sky salons to private pool decks and marina twilights.</p>
+            </div>
+            <div class="h-nav">
+              <button type="button" class="h-arrow" id="hPrevBtn" aria-label="Scroll gallery backward"><i class="bi bi-arrow-left"></i></button>
+              <button type="button" class="h-arrow" id="hNextBtn" aria-label="Scroll gallery forward"><i class="bi bi-arrow-right"></i></button>
+            </div>
+          </div>
+        </div>
+        <div class="h-pin" id="hPin">
+          <div class="h-track" id="hTrack">
+            <figure class="h-card">
+              <img src="images/penthouse-sky-living.jpg" alt="Double-height sky living gallery" loading="lazy" />
+              <figcaption><b>Sky Living Atelier</b><span>Double-Height Curtain Wall • Floor 68</span></figcaption>
+            </figure>
+            <figure class="h-card">
+              <img src="images/interior-sunny-lounge.jpg" alt="Sunlit open-plan timber kitchen and terrace lounge" loading="lazy" />
+              <figcaption><b>Sunlit Courtyard Salon</b><span>Teak Acoustic Panelling • Zero-Threshold Glass</span></figcaption>
+            </figure>
+            <figure class="h-card">
+              <img src="images/interior-dining-staircase.jpg" alt="Sculptural floating staircase and dining pavilion" loading="lazy" />
+              <figcaption><b>Floating Gallery Staircase</b><span>Travertine Floors • Custom Steel Joinery</span></figcaption>
+            </figure>
+            <figure class="h-card">
+              <img src="images/villa-tropical-lounge.jpg" alt="Sunken poolside lounge lit warmly at dusk" loading="lazy" />
+              <figcaption><b>Sunken Pool Lounge</b><span>Private Sanctuary • Dusk Lighting</span></figcaption>
+            </figure>
+            <figure class="h-card">
+              <img src="images/villa-mediterranean-pool.jpg" alt="Modernist white Mediterranean pool deck" loading="lazy" />
+              <figcaption><b>Limestone Pool Terrace</b><span>Heated Saltwater Pool • Private Cabana</span></figcaption>
+            </figure>
+            <figure class="h-card">
+              <img src="images/dubai-skyline-water.jpg" alt="Dubai twilight skyline panorama" loading="lazy" />
+              <figcaption><b>Dubai Harbor Views</b><span>Waterfront Berths • Global Desk Access</span></figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ ACT 3 : DUBAI INTERACTIVE WINDOW ============ -->
+      <section class="dubai-sec" id="dubai">
+        <div class="kicker" data-reveal>Act 03 — The Window</div>
+        <h2 class="sec-title" data-reveal>Open a window to <em>Dubai</em></h2>
+        <div class="window-stage" data-reveal>
+          <div class="window-grid">
+            <div class="w-text">
+              <h3>The<br />leading<br /><span class="pink">luxury</span></h3>
+              <p>Scroll down as sapphire French shutters part smoothly — framing your private vantage over Dubai's iconic waterfront.</p>
+              <div class="vista-pills" role="group" aria-label="Switch Dubai Window Vista">
+                <button type="button" class="v-pill on" data-vista="0">Waterfront Horizon</button>
+                <button type="button" class="v-pill" data-vista="1">Palm Pool Villa</button>
+                <button type="button" class="v-pill" data-vista="2">Marina Suites</button>
+              </div>
+            </div>
+
+            <div class="win" id="winBox">
+              <div class="view"><img id="winImg" src="images/dubai-skyline-water.jpg" alt="Dubai illuminated skyline and turquoise water framed through open arched doors" loading="lazy" /></div>
+              <div class="arch" aria-hidden="true"></div>
+              <div class="door l" aria-hidden="true"><span class="knob"></span></div>
+              <div class="door r" aria-hidden="true"><span class="knob"></span></div>
+              <div class="win-badge" id="winBadge">Palm Jumeirah • Golden Visa</div>
+            </div>
+
+            <div class="w-text r">
+              <h3>Property<br />portal<br />in <span class="pink">Dubai</span></h3>
+              <p>From Palm Jumeirah crescents to Downtown penthouses — escrow-verified titles with dedicated Royal Estate cross-border advisory.</p>
+            </div>
+          </div>
+
+          <div class="play-row">
+            <button type="button" class="play" id="playBtn" aria-label="Toggle immersive Dubai zoom tour">
+              <i class="bi bi-play-fill" id="playIcon"></i>
+            </button>
+            <div>
+              <b style="font-family:var(--font-d); font-size:1.12rem" id="tourLabel">Launch Panoramic Inspection</b><br />
+              <span style="color:var(--ink-2); font-size:.93rem">Toggle full shutter opening and high-resolution zoom across Dubai vistas.</span>
+            </div>
+            <button type="button" class="btn btn-ink magnetic" id="dubaiDeskBtn" style="margin-left:auto">Speak With Dubai Desk</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ ACT 4 : GREEN LIVING ============ -->
+      <section class="nature" id="nature">
+        <div class="n-bg"><img class="parallax" data-speed="14" src="images/nature-sunset-residences.jpg" alt="Architectural eco-residences glowing softly under sunset sky" loading="lazy" /></div>
+        <div class="n-veil"></div>
+        <div class="n-in">
+          <div class="kicker" style="color:#ffb3d4" data-reveal>Act 04 — Green Living</div>
+          <h2 data-reveal>Where Nature <em>Becomes Home</em></h2>
+          <p data-reveal>Contemporary engineering in harmony with ecological restraint. Every residence opens toward mature native canopies, greywater-fed botanical lakes, and passive solar shading.</p>
+          <div class="counters">
+            <div class="counter" data-reveal><b><span data-count="98">0</span><i>%</i></b><span>Open Green Landscape</span></div>
+            <div class="counter" data-reveal><b><span data-count="350">0</span><i>+</i></b><span>Mature Native Trees</span></div>
+            <div class="counter" data-reveal><b><span data-count="12">0</span><i> Acres</i></b><span>Lakes &amp; Botanical Trails</span></div>
+            <div class="counter" data-reveal><b><span data-count="2400">0</span><i>+</i></b><span>Resident Families</span></div>
+          </div>
+          <div style="margin-top:34px" data-reveal>
+            <button type="button" class="btn btn-pink magnetic" data-jump-project="Nature Edge Residences — Purbachal">Schedule Eco-Community Tour</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ ACQUISITION STEPS ============ -->
+      <section class="blk" id="steps">
+        <div class="kicker" data-reveal>How It Works</div>
+        <h2 class="sec-title" data-reveal>Four transparent steps <em>to ownership</em></h2>
+        <div class="steps">
+          <article class="step" data-reveal>
+            <div class="no">01</div>
+            <h3>Shortlist &amp; Compare</h3>
+            <p>Filter residences by district, budget, and lifestyle, then explore floorplates and monthly estimates interactively.</p>
+          </article>
+          <article class="step" data-reveal>
+            <div class="no">02</div>
+            <h3>Private Chauffeur Tour</h3>
+            <p>Reserve your preferred slot below to instantly receive a <code>.ics</code> calendar pass for your guided private viewing.</p>
+          </article>
+          <article class="step" data-reveal>
+            <div class="no">03</div>
+            <h3>Title Audit &amp; Escrow</h3>
+            <p>Our sovereign legal counsel provides verified title deeds, tax structuring, and UAE Golden Visa documentation.</p>
+          </article>
+          <article class="step" data-reveal>
+            <div class="no">04</div>
+            <h3>Bespoke Handover</h3>
+            <p>White-glove snag inspection, smart-home commissioning, and personal key handover alongside our concierge team.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============ VISIT & EXPERIENCE CENTER ============ -->
+      <section class="blk" id="visit">
+        <div class="visit">
+          <div>
+            <div class="kicker" data-reveal>Private Experience Center</div>
+            <h2 class="sec-title" data-reveal>Experience every detail <em>in person</em></h2>
+            <p class="sec-lead" data-reveal>Select a date and residence to reserve your private walkthrough. Upon submission, a verified calendar invite (<code>.ics</code>) is downloaded automatically and confirmed by our senior advisory partner.</p>
+
+            <div class="contact-lines">
+              <div class="cl" data-reveal>
+                <div class="ic"><i class="bi bi-geo-alt-fill"></i></div>
+                <div>
+                  <b>Royal Estate Flagship Hub</b>
+                  <span>D - 408, Housing Estate, Kushtia • Gulshan &amp; Dubai Advisory</span>
+                </div>
+              </div>
+              <div class="cl" data-reveal>
+                <div class="ic"><i class="bi bi-telephone-fill"></i></div>
+                <div>
+                  <b>+880 1552-333272</b>
+                  <span>Private Concierge • Daily 9:00 AM – 9:00 PM</span>
+                </div>
+                <button type="button" class="btn btn-ghost copy" data-copy="+8801552333272">Copy</button>
+              </div>
+              <div class="cl" data-reveal>
+                <div class="ic"><i class="bi bi-envelope-fill"></i></div>
+                <div>
+                  <b>info@royaltechbd.com</b>
+                  <span>Confidential Advisory Reply Within 4 Hours</span>
+                </div>
+                <button type="button" class="btn btn-ghost copy" data-copy="info@royaltechbd.com">Copy</button>
+              </div>
+            </div>
+
+            <div style="margin-top:22px; display:flex; gap:12px; flex-wrap:wrap" data-reveal>
+              <button type="button" class="btn btn-ink magnetic" id="brochureBtn">
+                <i class="bi bi-file-earmark-text"></i> Download 2026 Dossier
+              </button>
+            </div>
+          </div>
+
+          <form class="book" id="bookForm" data-reveal>
+            <div class="book-title">Reserve Private Viewing</div>
+            <label>Full Name
+              <input required name="name" type="text" placeholder="e.g. Tariq Mahmud" />
+            </label>
+            <div class="form-2col">
+              <label>Mobile / WhatsApp
+                <input required name="phone" type="tel" placeholder="+880 1552-333272" />
+              </label>
+              <label>Email Address
+                <input required name="email" type="email" placeholder="you@domain.com" />
+              </label>
+            </div>
+            <label>Preferred Residence
+              <select name="project" id="formProject">
+                <option>Crown Sky Penthouse — Gulshan Avenue</option>
+                <option>Villa Noam Sanctuary — Purbachal</option>
+                <option>Cantilever Twilight House — Banani</option>
+                <option>Nature Edge Residences — Purbachal</option>
+                <option>Anatolia Horizon Villa — Cox's Bazar</option>
+                <option>Paradiso Terrace Suites — Banani</option>
+                <option>Palm Crescent Sky Villa — Dubai</option>
+                <option>Kensington Timber Pavilion — Gulshan 2</option>
+                <option>Marina Harbor Residences — Dubai</option>
+              </select>
+            </label>
+            <div class="form-2col">
+              <label>Preferred Date
+                <input required name="date" type="date" />
+              </label>
+              <label>Time Slot
+                <select name="time">
+                  <option value="10:00">10:00 AM</option>
+                  <option value="12:00">12:00 PM</option>
+                  <option value="15:00">03:00 PM</option>
+                  <option value="17:00">05:00 PM</option>
+                </select>
+              </label>
+            </div>
+            <label class="checkbox-row">
+              <input type="checkbox" name="chauffeur" />
+              <span>Request complimentary chauffeur transfer to site</span>
+            </label>
+            <button class="btn btn-pink" type="submit" style="width:100%">
+              <i class="bi bi-calendar2-check"></i> Confirm Viewing &amp; Save Calendar Invite
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Editorial Footer -->
+    <footer>
+      <div class="foot-in">
+        <div class="foot-brand-col">
+          <span>&copy; 2026 <strong>Royal Estate</strong>. All rights reserved. Powered by <a href="https://www.royaltechbd.com/" target="_blank" rel="noopener noreferrer">Royal Technologies</a>.</span>
+        </div>
+        <span class="foot-tagline">Above the Clouds <b>✦</b> Where Nature Becomes Home</span>
+        <a href="#top" class="foot-top">Back to Top ↑</a>
+      </div>
+    </footer>
+
+    <!-- Interactive Property Dossier Modal -->
+    <div class="modal-backdrop" id="propModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="pmTitle">
+      <div class="modal-dialog prop-dialog">
+        <button type="button" class="modal-close" id="pmClose" aria-label="Close Residence Details"><i class="bi bi-x-lg"></i></button>
+        <div class="pm-media">
+          <img id="pmImg" src="images/penthouse-sky-living.jpg" alt="" />
+          <span class="tag" id="pmTag">Penthouse</span>
+        </div>
+        <div class="pm-body">
+          <div class="kicker" id="pmStatus">Ready for Handover</div>
+          <h3 id="pmTitle">Residence Title</h3>
+          <div class="loc" id="pmLoc"><i class="bi bi-geo-alt-fill"></i> Location</div>
+          <p class="pm-desc" id="pmDesc"></p>
+
+          <div class="pm-specs" id="pmSpecs"></div>
+
+          <!-- Interactive Monthly Installment Estimator -->
+          <div class="pm-calc">
+            <div class="pm-calc-head">
+              <b>Private Financing Estimator</b>
+              <span id="pmMonthly">$0 / mo</span>
+            </div>
+            <label>Down Payment (<span id="pmDownPct">30%</span>)
+              <input type="range" id="pmDownRange" min="20" max="60" step="5" value="30" />
+            </label>
+          </div>
+
+          <div class="pm-actions">
+            <button type="button" class="btn btn-pink" id="pmBookBtn" style="flex:1">Schedule Private Viewing</button>
+            <button type="button" class="btn btn-ghost" id="pmSaveBtn"><i class="bi bi-heart"></i> Save</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Booking Confirmation Modal -->
+    <div class="modal-backdrop" id="confirmModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="cmTitle">
+      <div class="modal-dialog confirm-dialog">
+        <div class="cm-icon"><i class="bi bi-calendar-check-fill"></i></div>
+        <h3 id="cmTitle">Private Viewing Reserved</h3>
+        <p id="cmMsg">Thank you. Your calendar pass has been downloaded and our senior partner will reach out shortly.</p>
+        <button type="button" class="btn btn-ink" id="cmClose" style="width:100%">Done &amp; Return</button>
+      </div>
+    </div>
+
+    <!-- Toast notification -->
+    <div id="toast" role="status" aria-live="polite"></div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
